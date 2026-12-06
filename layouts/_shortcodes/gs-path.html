@@ -1,0 +1,21 @@
+{{- /* The Getting Started path: the pages of the Getting Started menu in
+  order (menu weight), with the current page marked and a link to the next
+  step. Optional "skip": comma-separated URLs to leave out of the path.
+  Styles: assets/css/sections/getting-started.css (.gs-path). */ -}}
+{{- $skip := split (.Get "skip" | default "/robocupjunior-spirit/") "," -}}
+{{- $steps := slice -}}
+{{- range site.Menus.main }}{{ if eq .Identifier "gettingstarted" }}{{ range .Children }}{{ if not (in $skip .URL) }}{{ $steps = $steps | append . }}{{ end }}{{ end }}{{ end }}{{ end -}}
+{{- $here := .Page.RelPermalink -}}
+{{- $current := 0 -}}
+{{- range $i, $s := $steps }}{{ if eq $s.URL $here }}{{ $current = add $i 1 }}{{ end }}{{ end -}}
+<nav class="gs-path" aria-label="Getting started, step by step">
+  <p class="gs-path-label">Getting started{{ with $current }}: step {{ . }} of {{ len $steps }}{{ end }}</p>
+  <ol>
+  {{- range $i, $s := $steps }}
+    <li{{ if eq (add $i 1) $current }} class="is-current"{{ else if lt (add $i 1) $current }} class="is-done"{{ end }}><a href="{{ $s.URL }}"{{ if eq (add $i 1) $current }} aria-current="page"{{ end }}><span class="gs-path-num">{{ add $i 1 }}</span><span class="gs-path-name">{{ $s.Name }}</span></a></li>
+  {{- end }}
+  </ol>
+  {{- if and $current (lt $current (len $steps)) }}{{ $next := index $steps $current }}
+  <p class="gs-path-next"><a href="{{ $next.URL }}">Next: {{ $next.Name }} <span aria-hidden="true">→</span></a></p>
+  {{- end }}
+</nav>

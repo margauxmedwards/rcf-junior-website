@@ -203,3 +203,42 @@
 @media (max-width: 800px) {
   .gs-compare table { min-width: 720px; }
 }
+
+/* Article link: a slim clickable row with a small photo and the title
+   (gs-article shortcode). The title link covers the whole row. */
+.entry-content .gs-article { position: relative; display: flex; align-items: center; gap: 16px; max-width: 720px; margin: 8px 0 32px; padding: 10px 20px 10px 10px; background: var(--rcj-white); border: 1px solid var(--rcj-border); border-left: 4px solid var(--rcj-pink); border-radius: 10px; transition: box-shadow .2s ease, border-color .2s ease; }
+.gs-article-thumb { flex: none; width: 96px; height: 64px; border-radius: 6px; overflow: hidden; background: var(--rcj-surface-2); }
+.gs-article-thumb img { display: block; width: 100%; height: 100%; object-fit: cover; }
+.gs-article-body { flex: 1; min-width: 0; }
+.entry-content .gs-article-kicker { margin: 0; color: var(--rcj-muted); font-weight: 700; font-size: .9375rem; }
+.entry-content .gs-article-title { margin: 0; font-family: Poppins, "Source Sans Pro", sans-serif; font-weight: 700; font-size: 1.0625rem; line-height: 1.3; }
+.gs-article-title a { color: var(--rcj-navy); text-decoration: none; }
+.gs-article-title a::after { content: ""; position: absolute; inset: 0; }
+.gs-article-arrow { flex: none; color: var(--rcj-pink); font-weight: 700; font-size: 1.25rem; transition: transform .2s ease; }
+.gs-article:hover { border-color: var(--rcj-lavender); border-left-color: var(--rcj-pink); box-shadow: 0 6px 18px rgba(0, 18, 66, .1); }
+.gs-article:hover .gs-article-title a { color: var(--rcj-pink); text-decoration: underline; }
+.gs-article:hover .gs-article-arrow { transform: translateX(4px); }
+.gs-article:focus-within { outline: var(--rcj-focus); outline-offset: 3px; }
+.gs-article-title a:focus-visible { outline: none; }
+@media (max-width: 600px) { .gs-article-thumb { width: 64px; height: 48px; } }
+@media (prefers-reduced-motion: reduce) { .gs-article, .gs-article-arrow { transition: none; } }
+
+/* Getting Started path: numbered steps through the section's pages, the
+   current page highlighted (gs-path shortcode). */
+.entry-content .gs-path { margin: 32px 0; padding: 24px; background: var(--rcj-surface); border: 1px solid var(--rcj-border); border-radius: 12px; }
+.entry-content .gs-path-label { margin: 0 0 16px; color: var(--rcj-muted); font-weight: 700; font-size: .9375rem; letter-spacing: .06em; text-transform: uppercase; }
+.entry-content .gs-path ol { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 12px; counter-reset: none; }
+.entry-content .gs-path ol, .entry-content .gs-path li { margin: 0 !important; padding: 0 !important; }
+.entry-content .gs-path li::before, .entry-content .gs-path li::marker { content: none; }
+.entry-content .gs-path li a, .entry-content .gs-path li a span { text-decoration: none !important; }
+.gs-path li a { display: flex; align-items: center; gap: 10px; height: 100%; min-height: 48px; padding: 10px 12px; background: var(--rcj-white); border: 1px solid var(--rcj-border); border-radius: 10px; color: var(--rcj-navy) !important; text-decoration: none; font-weight: 600; line-height: 1.25; }
+.gs-path-num { flex: none; display: inline-flex; align-items: center; justify-content: center; width: 32px; height: 32px; border-radius: 50%; border: 2px solid var(--rcj-navy); font-family: Poppins, "Source Sans Pro", sans-serif; font-weight: 800; font-size: .9375rem; }
+.gs-path li a:hover { border-color: var(--rcj-lavender); }
+.entry-content .gs-path li a:hover .gs-path-name { text-decoration: underline !important; }
+.gs-path li.is-current a { border: 2px solid var(--rcj-pink); }
+.gs-path li.is-current .gs-path-num { background: var(--rcj-pink); border-color: var(--rcj-pink); color: var(--rcj-white); }
+.gs-path li.is-done .gs-path-num { background: var(--rcj-navy); color: var(--rcj-white); }
+.gs-path li a:focus-visible { outline: var(--rcj-focus); outline-offset: 2px; }
+.entry-content .gs-path-next { margin: 16px 0 0; font-weight: 700; }
+.gs-path-next a { color: var(--rcj-pink); }
+@media (max-width: 600px) { .entry-content .gs-path { padding: 16px; } .entry-content .gs-path ol { grid-template-columns: 1fr; } }

@@ -16,29 +16,31 @@ Robotics is one of the most effective ways to engage students in hands-on, meani
 ## Why Robotics?
 {{< /wp-prose >}}
 
-{{< gs-cards cols="4" >}}
+{{< gs-cards cols="2" >}}
 - **Learning becomes visible.** When students write code and see a robot move, abstract concepts become concrete, and mistakes show up as behaviour they can debug.
 - **It works for mixed abilities.** Beginners start with simple behaviours while advanced students tackle sensing, control and optimisation.
 - **It builds lasting skills.** Programming, electronics and engineering, alongside teamwork, communication, project management and resilience.
 - **It fits across the curriculum.** Robotics connects mathematics, science, technology and design, and supports literacy through documentation and presentations.
 {{< /gs-cards >}}
 
-{{< wp-prose >}}
-Read the full article: [Why Educators Should Get Their Students Into Robotics](/why-robotics/).
+{{< gs-article path="/posts/why-robotics" kicker="Read more" >}}
 
+{{< wp-prose >}}
 ## Why RoboCupJunior?
 {{< /wp-prose >}}
 
-{{< gs-cards cols="4" >}}
-- **Any platform.** Use the kits your school already has, and let advanced students move on to microcontrollers and custom designs.
-- **Fully autonomous robots.** No remote control: students design robots that sense, decide and recover from errors on their own, just like real-world robotics.
-- **Students explain their work.** Judging interviews and technical documentation reward teams who understand how and why their robot works.
-- **It complements other programs.** Many students learn the basics in kit-based competitions, then take the next step into RoboCupJunior’s open challenges.
+{{< gs-cards cols="2" >}}
+- **The challenges stay the same.** Soccer, Rescue and OnStage change very little from year to year. Lessons, robots and practice fields you build this year still work next year, and students can return season after season to improve.
+- **It works with what you already have.** RoboCupJunior is open to any robot platform: LEGO SPIKE, EV3, VEX, micro:bit, Arduino, Raspberry Pi or custom builds. Start with the kits in your cupboard.
+- **It complements other competitions.** If your students already take part in programs such as FIRST LEGO League, VEX or the World Robot Olympiad, the same kits and skills carry over, and RoboCupJunior’s open, fully autonomous challenges are a natural next step. See [Comparing Robotics Competitions](/comparing-competitions/).
+- **It can be low cost.** Practise on printed tiles, paper, cardboard and tape instead of competition fields, reuse equipment for years, and use Rescue Simulation with no robot hardware at all.
+- **It is education-led.** RoboCupJunior is designed around learning, not just winning. Embed a challenge in the curriculum as a project-based unit in digital technologies, science or engineering, or simply use it to teach robotics in the classroom, with or without competing.
+- **Students own their work.** Robots are fully autonomous, and judges interview students about how and why their robot works, so the learning is the students’ own.
 {{< /gs-cards >}}
 
-{{< wp-prose >}}
-Read more: [RoboCupJunior: Open-Source Robotics for Any Platform](/robocupjunior-open-source-robotics-for-any-platform/).
+{{< gs-article path="/posts/robocupjunior-open-source-robotics-for-any-platform" kicker="Read more" >}}
 
+{{< wp-prose >}}
 ## You Don’t Need to Be the Expert
 {{< /wp-prose >}}
 
@@ -53,29 +55,40 @@ A common worry is that teachers must be highly technical to run a robotics progr
 {{< gs-steps >}}
 1.  **Start small.** One or two teams in an entry-level division is a great first season. Successful programs grow over time.
 2.  **Use what you have.** Classroom kits are fine. [Starting a Team](/robocup-beginners-guide/) covers platforms, costs, practice fields and tutorials.
-3.  **Contact your Regional Representative.** They can tell you about local workshops, events and other schools nearby.
+3.  **Get in touch when you’re ready to compete.** You don’t need to contact anyone to start. Your Regional Representative can help you find events. [No Regional Representative?](/qualification/#no-regional-representative)
 4.  **Connect with other mentors.** The [Forum](https://junior.forum.robocup.org/) and [Discord](https://robocup-junior.github.io/soccer-rules/discord/) are full of teachers and mentors happy to help.
 {{< /gs-steps >}}
 
+{{< wp-prose >}}
+Ready to plan your program? [RoboCupJunior at Your School](/robocupjunior-at-your-school/) walks you through a first season: equipment, practice fields, a school-year plan, and links to free lesson plans and worksheets in the [RCJ Teacher Hub](https://margauxmedwards.github.io/rcj-teacher-hub/).
+{{< /wp-prose >}}
+
 {{< wp-buttons >}}
+{{< wp-button-item url="/robocupjunior-at-your-school/" text="RoboCupJunior at Your School" accent="true" >}}
 {{< wp-button-item url="https://drive.google.com/file/d/1aIRAKW0iF_Pxi4grYXEGVand2XSj1oLw/view" text="Find Your Regional Representative" >}}
 {{< /wp-buttons >}}
 
-{{< wp-anchored-heading id="resources-for-educators" text="Resources for Educators" >}}
+{{< wp-anchored-heading id="werob" text="Learn From Other Educators at WEROB" >}}
 
-{{< wp-prose >}}
-Classroom material, curriculum links, research on RoboCupJunior and talks from other teachers, drawn from the [resource library](/resources/). Know something that should be here? [Suggest a resource](https://github.com/robocup-junior/rcj-resources/issues/new?template=suggest-resource.yml).
-{{< /wp-prose >}}
+{{< media-text image="/wp-content/uploads/2026/04/WEROB_2026-scaled.png" alt="WEROB 2026 poster: Workshop on Education and Robotics at RoboCup 2026, Incheon, Republic of Korea" columns="32% auto" align="center" >}}
+The **Workshop on Educational Robotics (WEROB)** is held every year alongside RoboCup. Teachers, mentors and researchers from around the world share what works when robotics meets the classroom: curriculum units, project-based learning, low-cost robots, teacher training, outreach to new communities and research on how students learn.
 
-{{< educator-resources >}}
+**Past talks and papers are free to read online.** WEROB has run since 2012, so whatever you are trying to do in your school, another educator has probably tried it and written it up.
 
-{{< wp-prose >}}
-## Learn From Other Educators
+**Share your own work.** WEROB welcomes classroom stories as well as research. Presenting is a great way to connect with educators in other regions.
+{{< /media-text >}}
 
-The [Workshop on Educational Robotics (WEROB)](/rcj-werob/) is held each year alongside RoboCup, where teachers, mentors and researchers share what works. Their talks for educators are listed above.
+{{< gs-next label="WEROB workshops" >}}
+- **[WEROB 2026](/werob-2026/)** Incheon, Republic of Korea: programme, talks and workshop materials.
+- **[WEROB 2025](/werob-2025/)** Salvador, Brazil: talks and papers.
+- **[WEROB 2024](/werob-2024/)** Eindhoven, the Netherlands: talks and workshop materials.
+- **[All WEROB workshops](/rcj-werob/)** Every workshop since 2012, and how to take part.
+{{< /gs-next >}}
 
-Have something to share? Consider presenting your own work at WEROB. See [Resources](/resources/) for past workshops.
-{{< /wp-prose >}}
+{{< wp-buttons >}}
+{{< wp-button-item url="/rcj-werob/" text="About WEROB" accent="true" >}}
+{{< wp-button-item url="/call-for-participation-werob-2026/" text="Call for Participation 2026" >}}
+{{< /wp-buttons >}}
 
 {{< wp-anchored-heading id="pathway-to-2050" text="The Pathway to 2050" >}}
 
@@ -86,11 +99,15 @@ Students can join RoboCupJunior with no experience at all, grow with challenges 
 
 Widening who joins matters too. We actively encourage schools to bring more girls and students from under-represented communities into robotics, because the next generation of engineers should reflect everyone.
 
+{{< /wp-prose >}}
+
+{{< gs-path >}}
+
+{{< wp-prose >}}
 ## Where to Next?
 {{< /wp-prose >}}
 
 {{< wp-buttons >}}
-{{< wp-button-item url="/gettingstarted/" text="How to Get Started" >}}
-{{< wp-button-item url="/robocup-beginners-guide/" text="Starting a Team" >}}
+{{< wp-button-item url="/robocupjunior-at-your-school/" text="RoboCupJunior at Your School" accent="true" >}}
 {{< wp-button-item url="/qualification/" text="Qualification and Competitions" >}}
 {{< /wp-buttons >}}

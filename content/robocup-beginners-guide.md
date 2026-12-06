@@ -13,7 +13,7 @@
 {{< wp-prose >}}
 Starting a team is easier than it looks. You don’t need expensive equipment or an expert teacher: just a few curious students, a mentor, and a robot you can program. This page covers forming a team, choosing a platform and costs, then points you to guides, tutorials, code and practice fields for your league.
 
-New to RoboCupJunior? Read [How to Get Started](/gettingstarted/) first.
+New to RoboCupJunior? Read [How to Get Started](/gettingstarted/) first. Teachers planning a school program: see [RoboCupJunior at Your School](/robocupjunior-at-your-school/).
 
 ## Forming a Team
 {{< /wp-prose >}}
@@ -31,7 +31,7 @@ Places at SuperRegional and International competitions are **not given to indivi
 {{< /wp-prose >}}
 
 {{< gs-steps >}}
-1.  **Join your region.** Take part in the events run by your Regional Representative or regional committee.
+1.  **Join your region.** Take part in the events run by your Regional Representative or regional committee. If your region has none, email junior_execs \[@\] lists.robocup.org.
 2.  **Qualify at your regional tournament.** Your region uses its own qualifying events to choose its teams.
 3.  **Receive a slot from your region.** Your Regional Representative assigns the region’s slots, and confirmed teams are invited to register.
 {{< /gs-steps >}}
@@ -40,8 +40,8 @@ Places at SuperRegional and International competitions are **not given to indivi
 RoboCup regional committees are accredited by the RoboCup Federation and manage qualification for their region when places are limited. Read about their role and the official procedures on the [RoboCup Regional Committees](https://robocup.org/organization/regional_committees) page, and see [Qualification and Competitions](/qualification/) for how the season works.
 {{< /wp-prose >}}
 
-{{< gs-callout title="No regional committee in your region yet?" >}}
-Your pathway towards the International Competition starts by competing at other regions’ events (Regional Opens) and at SuperRegional events, or by [developing a regional committee](/qualification/#bringing-robocupjunior-to-a-new-region) for your region.
+{{< gs-callout title="No Regional Representative in your region yet?" >}}
+You can still start. Build your team at your school or club and invite other schools nearby to start too. When you are ready to compete, email the RoboCupJunior Executive Committee at junior_execs \[@\] lists.robocup.org: we can connect you with organisations and schools doing RoboCup in your region, point you to Regional Opens and SuperRegional events you can enter as your first competition (they will help you towards qualifying for international events), and help you [establish a Regional Representative](/qualification/#no-regional-representative).
 {{< /gs-callout >}}
 
 {{< wp-image image="/wp-content/uploads/2026/10/robocupjunior-team-testing-robot.jpg" figure-class="wp-block-image size-full" alt="Three students lean over the edge of a soccer field to test their robot, which is connected to a laptop." caption="RoboCup 2025, Salvador, Brazil" >}}
@@ -68,7 +68,7 @@ Start with what your school or club already has. Beginners can be competitive wi
 - **Equipment is a one-off investment.** The challenges change very little from year to year, so robots, sensors and fields can be reused for many seasons.
 - **Software is usually free.** Most kits and microcontrollers have free programming tools, and the simulation challenges need no robot hardware at all.
 - **You don’t need a competition field.** Many teams practise on printed tiles, cardboard or a classroom floor. Browse [fields and equipment](/resources/#rf-field) in the resource library to build your own.
-- **Entry fees vary by region.** Ask your Regional Representative what local events cost.
+- **Entry fees vary by region.** Ask your Regional Representative or the event organisers what local events cost.
 {{< /gs-cards >}}
 
 {{< wp-prose >}}
@@ -102,11 +102,14 @@ Our [resource library](/resources/) collects the rules, beginner tutorials, code
 {{< wp-button-item url="/resources/" text="All resources" >}}
 {{< /wp-buttons >}}
 
+{{< gs-path >}}
+
 {{< wp-prose >}}
 ## Where to Next?
 {{< /wp-prose >}}
 
 {{< wp-buttons >}}
+{{< wp-button-item url="/for-educators/" text="For Educators" accent="true" >}}
+{{< wp-button-item url="/robocupjunior-at-your-school/" text="RoboCupJunior at Your School" >}}
 {{< wp-button-item url="/qualification/" text="Qualification and Competitions" >}}
-{{< wp-button-item url="/for-educators/" text="For Educators" >}}
 {{< /wp-buttons >}}

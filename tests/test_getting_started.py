@@ -14,7 +14,7 @@ ANCHORS = {
     "gettingstarted": ["league-soccer", "league-rescue", "league-onstage"],
     "robocup-beginners-guide": ["competing-beyond-your-region", "tips", "resources"],
     "qualification": ["bringing-robocupjunior-to-a-new-region", "making-the-most-of-competitions"],
-    "for-educators": ["resources-for-educators", "educator-resources", "pathway-to-2050"],
+    "for-educators": ["werob", "pathway-to-2050"],
 }
 
 

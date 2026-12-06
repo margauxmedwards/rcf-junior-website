@@ -17,7 +17,7 @@ Your first RoboCupJunior competition is exciting, busy and sometimes a little ne
 {{< /wp-prose >}}
 
 {{< gs-steps >}}
-1.  **Register through your region.** Local and regional events are run by your Regional Representative or regional organizers. For SuperRegional and International competitions, places come through your region; see [Qualification and Competitions](/qualification/).
+1.  **Register through your region.** Local and regional events are run by your Regional Representative or regional organizers. If your region has neither, email junior_execs \[@\] lists.robocup.org for help finding an event. For SuperRegional and International competitions, places come through your region; see [Qualification and Competitions](/qualification/).
 2.  **Check the rules again.** Rules are updated every year. Read the current rules for your league, and check the [Forum](https://junior.forum.robocup.org/) for clarifications.
 3.  **Prepare your documentation.** Depending on your league, this may include a poster, a technical description, a video or an engineering journal. Judges use it to understand your robot.
 4.  **Practise setting up.** Time how long it takes to unpack, start and calibrate your robot, and write down your setup steps.
@@ -75,11 +75,16 @@ Judges and organizers notice teams who keep going. A robot that recovers reliabl
 {{< wp-prose >}}
 Read more in [The RoboCupJunior Spirit](/robocupjunior-spirit/) and [How to get the most out of RoboCup(Junior)](/how-to-get-the-most-out-of-robocupjunior/).
 
+{{< /wp-prose >}}
+
+{{< gs-path >}}
+
+{{< wp-prose >}}
 ## Where to Next?
 {{< /wp-prose >}}
 
 {{< wp-buttons >}}
-{{< wp-button-item url="/robocup-beginners-guide/" text="Starting a Team" >}}
+{{< wp-button-item url="/events/" text="RoboCup Events" >}}
 {{< wp-button-item url="/qualification/" text="Qualification and Competitions" >}}
 {{< wp-button-item url="/robocupjunior-spirit/" text="The RoboCupJunior Spirit" >}}
 {{< /wp-buttons >}}

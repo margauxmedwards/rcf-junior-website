@@ -47,7 +47,7 @@ html[data-theme="dark"] :is(
   .werob-actions a, .rules-embed__bar, a.rules-embed__open,
   .gs-steps > ol > li::before, .gs-checklist > ul > li::before, a.rcjlx-btn, a.rcjp-page-link
 ) {
-  --rcj-navy: #001242;
+  --rcj-navy: #1b2440;          /* slate, same hue as the page (was #001242) */
   --rcj-white: #ffffff;
   --rcj-pink: #d40560;
   --rcj-pink-dark: #bb0047;
@@ -56,8 +56,33 @@ html[data-theme="dark"] :is(
   --rcj-focus: 3px solid #ffffff;
 }
 
-/* Navy sections need to stand apart from the dark page */
-html[data-theme="dark"] :is(.rcjh-band-navy, .lg-section--navy) { background: #12205a; }
+/* Navy surfaces: the light theme's saturated navy (#001242, or the brighter
+   #12205a used before) clashed with the blue-grey dark page. In dark mode
+   they use slate tones of the same hue as the page, a step lighter than the
+   cards, and are set apart by borders rather than by colour.
+   White text on #1b2440 is 15.6:1. */
+html[data-theme="dark"] :is(.rcjh-band-navy, .lg-section--navy) { background: #1b2440; }
+html[data-theme="dark"] .rcjh-band-navy { border-block: 1px solid #2d3757; }
+html[data-theme="dark"] .lg-section--navy { border: 1px solid #2d3757; }
+html[data-theme="dark"] .rcjh-hero { background: #0f1529; }
+html[data-theme="dark"] .rcjh-hero::before { background: linear-gradient(90deg, rgba(11, 16, 32, .9) 0%, rgba(11, 16, 32, .85) 40%, rgba(11, 16, 32, .5) 70%, rgba(11, 16, 32, .3) 100%); }
+@media (max-width: 800px) { html[data-theme="dark"] .rcjh-hero::before { background: rgba(11, 16, 32, .85); } }
+html[data-theme="dark"] .rcjp-banner-panel { background: rgba(15, 21, 41, .94); }
+html[data-theme="dark"] .rcjp-banner::before { background: linear-gradient(180deg, rgba(11, 16, 32, .35), rgba(11, 16, 32, .7)); }
+/* Page title panels on banners (WordPress theme: navy at 65%) */
+html[data-theme="dark"] :is(#header-page-title, #header-page-title-inside) { background-color: rgba(11, 16, 32, .65); }
+html[data-theme="dark"] .rcj-banner-plain :is(#header-page-title, #header-page-title-inside) { background-color: transparent; }
+/* Footer: same tone as the header, so the page is framed evenly */
+html[data-theme="dark"] :is(#footer, #colophon) { background-color: #0f1529; }
+html[data-theme="dark"] #footer { border-top: 1px solid #2d3757; }
+html[data-theme="dark"] #footer-bottom { background: #0b1020; }
+/* Navy buttons and number badges sit on dark cards: lift them to the dark
+   button tone so they stay visible (white text 9.9:1). */
+html[data-theme="dark"] .rcjh a.rcjh-btn-dark,
+html[data-theme="dark"] .rcjh a.rcjh-btn-dark:visited { background: #3a4358; }
+html[data-theme="dark"] .rcjh a.rcjh-btn-dark:hover,
+html[data-theme="dark"] .rcjh a.rcjh-btn-dark:focus-visible { background: #4a5470; }
+html[data-theme="dark"] .gs-steps > ol > li::before { background: #3a4358; }
 
 /* ---------------------------------------------------------------------------
  * 2. Page structure (WordPress theme colours)
@@ -148,7 +173,7 @@ html[data-theme="dark"] .rcj-theme-toggle .rcj-icon-sun { display: block; }
 }
 
 /* Navy circles and markers would vanish on dark cards: lift them */
-html[data-theme="dark"] :is(.rcjh-step-num, .about-year__badge) { background: #2b3f8f; }
+html[data-theme="dark"] :is(.rcjh-step-num, .about-year__badge) { background: #3a4358; }
 
 /* Resource finder (its colours are set inline in resource-finder.html) */
 html[data-theme="dark"] .rcjrf button.rcjrf-chip { background-color: #141b2e !important; color: #e8ecf6 !important; border-color: #8f98ad; }

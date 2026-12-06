@@ -74,22 +74,27 @@ disableKinds = ["taxonomy"]
     parent = "gettingstarted"
     name = "Qualification and Competitions"
     url = "/qualification/"
-    weight = 23
+    weight = 25
   [[menus.main]]
     parent = "gettingstarted"
     name = "Your First Competition"
     url = "/your-first-competition/"
-    weight = 24
+    weight = 26
   [[menus.main]]
     parent = "gettingstarted"
     name = "For Educators"
     url = "/for-educators/"
-    weight = 25
+    weight = 23
+  [[menus.main]]
+    parent = "gettingstarted"
+    name = "RoboCupJunior at Your School"
+    url = "/robocupjunior-at-your-school/"
+    weight = 24
   [[menus.main]]
     parent = "gettingstarted"
     name = "The RoboCupJunior Spirit"
     url = "/robocupjunior-spirit/"
-    weight = 26
+    weight = 27
 
   [[menus.main]]
     identifier = "resources"
