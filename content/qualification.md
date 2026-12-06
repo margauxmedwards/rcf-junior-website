@@ -157,7 +157,7 @@ Congratulations! Not on its own: entry to the International Competition is only 
 {{< /gs-faq >}}
 
 {{< gs-faq q="Can we change team members after qualifying?" >}}
-Yes, you can add new members up to the league’s team size, as long as at least one student from the qualifying team continues.
+Yes, but make sure your team still complies with the [General Rules](/robocupjunior-general-rules/), which set out the requirements for team changes (for example team size and who must continue from the qualifying team). Check them before you make any change to your team.
 {{< /gs-faq >}}
 
 {{< gs-faq q="We just missed out on a place. Is there any chance a slot opens up?" >}}
