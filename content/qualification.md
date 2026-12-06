@@ -61,7 +61,7 @@ At the start of each competition year, Regional Representatives complete the **S
 
 ### Moving Up With Your Team
 
-When a team qualifies, **at least one of the students who qualified** travels on to the next event. You can welcome new members along the way, up to the league’s team size, as long as everyone has a technical role. The [General Rules](/robocupjunior-general-rules/) have the details.
+Teams can change as they move from one event to the next, but every change must comply with the [General Rules](/robocupjunior-general-rules/), which set out who must continue from the qualifying team, team sizes and members’ roles. Check them before you change your team.
 
 {{< /wp-prose >}}
 
