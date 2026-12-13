@@ -50,7 +50,7 @@ Our International Committees are the heart of RoboCupJunior. Comprised of dedica
 {{< wp-people >}}
 {{< wp-person image="/wp-content/uploads/2025/08/isa.png" name="Isa El Doori" figure-class="wp-block-image size-full is-resized" >}}
 {{< wp-person image="/wp-content/uploads/2026/08/white.png" name="Daichi Tsuruoka" figure-class="wp-block-image size-full is-resized" >}}
-{{< wp-person image="/wp-content/uploads/2026/08/white.png" name="James Talkington" figure-class="wp-block-image size-full is-resized" >}}
+{{< wp-person image="/wp-content/uploads/2026/08/Soccer-James-Talkington.jpg" name="James Talkington" figure-class="wp-block-image size-full is-resized" >}}
 {{< wp-person image="/wp-content/uploads/2025/08/Soccer-Mohammad-Hadi-Shirani.jpg" name="Mohammad Hadi Shirani" figure-class="wp-block-image size-full is-resized" >}}
 {{< /wp-people >}}
 
@@ -66,7 +66,7 @@ Our International Committees are the heart of RoboCupJunior. Comprised of dedica
 
 {{< wp-people >}}
 {{< wp-person image="/wp-content/uploads/2025/08/OnStage-Thundluck-Sereevoravitgul.jpg" name="Thundluck Sereevoravitgul" figure-class="wp-block-image size-full is-resized" >}}
-{{< wp-person image="/wp-content/uploads/2026/08/white.png" name="Jakub Krcho" figure-class="wp-block-image size-full is-resized wp-container-content-69bc4bdf" >}}
+{{< wp-person image="/wp-content/uploads/2026/08/OnStage-Jakub-Krcho.jpg" name="Jakub Krcho" figure-class="wp-block-image size-full is-resized wp-container-content-69bc4bdf" >}}
 {{< wp-person image="/wp-content/uploads/2025/08/Olivier.png" name="Olivier Marty" figure-class="wp-block-image size-full is-resized wp-container-content-69bc4bdf" >}}
 {{< /wp-people >}}
 
