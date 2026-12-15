@@ -1,0 +1,54 @@
+name: junior-website
+
+services:
+  initialize:
+    image: alpine:3.24.2@sha256:294b683cb724975bec92580e1e685676bd4b50bda910ddb8c51d4cabeaec77e6
+    user: "0:0"
+    command: ["sh", "-ec", "mkdir -p /publish/releases; chown 1000:1000 /runner /publish /publish/releases"]
+    volumes:
+      - runner-data:/runner
+      - published:/publish
+    network_mode: none
+    restart: "no"
+
+  runner:
+    image: junior-gh-runner:2.339.0-r1
+    pull_policy: never
+    build:
+      context: ./runner
+    user: "1000:1000"
+    restart: unless-stopped
+    depends_on:
+      initialize:
+        condition: service_completed_successfully
+    environment:
+      RUNNER_REGISTRATION_TOKEN: ${RUNNER_REGISTRATION_TOKEN:-}
+    volumes:
+      - runner-data:/data
+      - published:/publish
+    networks: [runner]
+
+  site:
+    image: nginx:1.30.3-alpine@sha256:0d3b80406a13a767339fbe2f41406d6c7da727ab89cf8fae399e81f780f814d1
+    restart: unless-stopped
+    depends_on:
+      initialize:
+        condition: service_completed_successfully
+    volumes:
+      - ./nginx.conf:/etc/nginx/conf.d/default.conf:ro
+      - published:/srv/site:ro
+    networks:
+      internet:
+        aliases: [junior-site]
+
+volumes:
+  runner-data:
+    name: junior-website-runner
+  published:
+    name: junior-website-published
+
+networks:
+  runner:
+  internet:
+    external: true
+    name: internet
