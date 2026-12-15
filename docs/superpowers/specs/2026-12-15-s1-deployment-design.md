@@ -130,7 +130,9 @@ happens.
   runner binary checked by SHA-256), without Hugo, Pagefind or Sveltia. It
   contains the publish script. It runs as UID 1000, has no Docker socket, and
   mounts only its own state volume and the junior published volume. It is on
-  its own Docker network with internet access to GitHub and nothing else on s1.
+  its own Docker network, shared with no other container. Ports that s1
+  publishes on its public interfaces stay reachable from it, as they are from
+  the internet.
 - The image is built on a workstation and loaded on s1 with `docker load`, as
   in the main site's README. The runner binary updates itself.
 - Registration uses a one-time organization registration token, as the main
@@ -215,8 +217,10 @@ below.
 - Organization base permission stays `none`. The maintainers are the
   `rcf-execs` team ("RoboCup Federation Execs Representing RoboCupJunior":
   mrshu, rbonill, ChristianH99, willplum, tatianapazelli, margauxmedwards,
-  tlinnemann), which already has Admin on this repository. An editors team
-  gets Write; who belongs in it is still open.
+  tlinnemann), which already has Admin on this repository. The editors are
+  the three league committee teams, `rcj-committee_onstage`,
+  `rcj-committee_rescue` and `rcj-committee_soccer`, each with Write. The
+  sub-committee teams are not nested under them and get no access.
 - A ruleset on `main`: changes only through pull requests, one approval,
   required checks from the pull request workflow, no force pushes and no
   deletion.
