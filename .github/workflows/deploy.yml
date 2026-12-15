@@ -1,0 +1,51 @@
+name: Deploy
+
+# Builds on GitHub-hosted runners, then publishes on the s1 runner. The s1
+# runner group only accepts this file on main, and the publish job runs no
+# repository code: it downloads the artifact and calls the script baked into
+# the runner image (infra/runner/publish-junior-site).
+on:
+  push:
+    branches: [main]
+  schedule:
+    # Daily rebuild so the events and forum lists stay fresh.
+    - cron: '17 3 * * *'
+  workflow_dispatch:
+
+permissions: {}
+
+concurrency:
+  group: deploy-production
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
+        with:
+          persist-credentials: false
+      - uses: ./.github/actions/build-site
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4.6.2
+        with:
+          name: site
+          path: public
+          retention-days: 1
+          if-no-files-found: error
+
+  publish:
+    needs: build
+    runs-on: [self-hosted, robocup-junior-website]
+    environment: production
+    steps:
+      - uses: actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093 # v4.3.0
+        with:
+          name: site
+          path: ${{ runner.temp }}/site
+      - name: Publish
+        run: publish-junior-site "$RUNNER_TEMP/site" "$GITHUB_SHA"
+      - name: Remove the downloaded artifact
+        if: always()
+        run: rm -rf "$RUNNER_TEMP/site"

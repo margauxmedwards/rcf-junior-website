@@ -83,5 +83,6 @@ refresh the page layout, homepage card or related-post snapshots.
 Forum lists fetch recent topics during each build. If a feed cannot be
 reached or parsed, the site uses the saved list in `data/forum_fallbacks.json`.
 
-When configuring hosting, redirect `/feed/` to `/index.xml` so existing
+The site is built by `.github/workflows/deploy.yml` and served from s1; see
+`infra/README.md`. The server redirects `/feed/` to `/index.xml` so existing
 WordPress RSS subscribers can follow the feed.

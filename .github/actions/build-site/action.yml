@@ -1,0 +1,19 @@
+name: Build site
+description: Run the tests and build the production site into public/. The caller checks out the repository first.
+
+runs:
+  using: composite
+  steps:
+    - uses: peaceiris/actions-hugo@d1c81a15d4e6dca7086a17b9c2565cb70fd576bf # v3.3.0
+      with:
+        hugo-version: '0.169.0'
+        extended: true
+    - name: Run tests
+      shell: bash
+      run: python3 -m unittest discover -s tests
+    - name: Build site
+      shell: bash
+      run: hugo --gc --minify
+    - name: Check the build
+      shell: bash
+      run: test -s public/index.html
