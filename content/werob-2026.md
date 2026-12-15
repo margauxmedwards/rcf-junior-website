@@ -3,7 +3,9 @@
   "date": "2026-11-22T12:00:00",
   "url": "/werob-2026/",
   "type": "legacy-links",
-  "description": "Programme, talks and workshop materials from the 2026 Workshop on Educational Robotics (WEROB) in Incheon, Republic of Korea."
+  "description": "Programme, talks and workshop materials from the 2026 Workshop on Educational Robotics (WEROB) in Incheon, Republic of Korea.",
+  "page_layout": "one-column",
+  "section_css": "werob"
 }
 
 {{< werob-intro tagline="An event co-located with the RoboCup 2026 Symposium" where="Incheon, Republic of Korea" event="RoboCup 2026" >}}

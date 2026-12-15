@@ -3,7 +3,9 @@
   "date": "2026-11-22T12:00:00",
   "url": "/werob-2025/",
   "type": "legacy-links",
-  "description": "Programme, talks, posters and hands-on workshop materials from the 2025 Workshop on Educational Robotics (WEROB) in Salvador, Brazil."
+  "description": "Programme, talks, posters and hands-on workshop materials from the 2025 Workshop on Educational Robotics (WEROB) in Salvador, Brazil.",
+  "page_layout": "one-column",
+  "section_css": "werob"
 }
 
 {{< werob-intro tagline="An event co-located with the RoboCup 2025 Symposium" where="Salvador, Brazil" event="RoboCup 2025" >}}

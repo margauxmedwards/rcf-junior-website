@@ -3,7 +3,9 @@
   "date": "2026-11-22T12:00:00",
   "url": "/werob-2024/",
   "type": "legacy-links",
-  "description": "Programme, talks and workshop materials from the 2024 Workshop on Educational Robotics (WEROB) in Eindhoven, the Netherlands."
+  "description": "Programme, talks and workshop materials from the 2024 Workshop on Educational Robotics (WEROB) in Eindhoven, the Netherlands.",
+  "page_layout": "one-column",
+  "section_css": "werob"
 }
 
 {{< werob-intro tagline="An event co-located with the RoboCup 2024 Symposium" where="Eindhoven, Netherlands" event="RoboCup 2024" >}}

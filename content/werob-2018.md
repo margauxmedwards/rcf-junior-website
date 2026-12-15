@@ -3,7 +3,9 @@
   "date": "2026-11-22T12:00:00",
   "url": "/werob-2018/",
   "type": "legacy-links",
-  "description": "Programme, talks and papers from the 2018 Workshop on Educational Robotics (WEROB) in Montreal, Canada."
+  "description": "Programme, talks and papers from the 2018 Workshop on Educational Robotics (WEROB) in Montreal, Canada.",
+  "page_layout": "one-column",
+  "section_css": "werob"
 }
 
 {{< werob-intro tagline="An event co-located with the RoboCup 2018 Symposium" where="Montreal, Canada" event="RoboCup 2018" >}}
