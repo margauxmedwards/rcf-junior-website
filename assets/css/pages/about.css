@@ -46,9 +46,10 @@
 /* ---- About page ---- */
 /* Text beside a logo: the logo sits at a fixed size in a light panel, so
    both intro sections line up the same way. */
-.entry-content .about-split { display: grid; grid-template-columns: minmax(0, 1fr) minmax(200px, 300px); gap: 24px 40px; align-items: center; margin: 0 0 48px; }
-.entry-content .about-split--right { grid-template-columns: minmax(200px, 300px) minmax(0, 1fr); }
-.entry-content .about-split--right .about-split__text { order: 2; }
+.entry-content .about-split { display: grid; grid-template-columns: minmax(200px, 300px) minmax(0, 1fr); gap: 24px 40px; align-items: center; margin: 0 0 48px; }
+.entry-content .about-split__text { order: 2; }
+.entry-content .about-split--right { grid-template-columns: minmax(0, 1fr) minmax(200px, 300px); }
+.entry-content .about-split--right .about-split__text { order: 0; }
 .about-split__text > h2:first-child { margin-top: 0; }
 .about-split__text > :last-child { margin-bottom: 0; }
 .about-split__text .wp-block-buttons { margin-top: 16px; }
