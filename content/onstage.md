@@ -30,12 +30,12 @@ A performance must showcase the implementation and integration of **four** robot
 {{< /league-section >}}
 
 {{< league-section title="2027 OnStage rules" >}}
-Please leave any feedback in the [forum](https://junior.forum.robocup.org/c/robocupjunior-onstage/7 "newtab"). The OnStage 2027 scoresheets are coming soon.
+Please leave any feedback in the [forum](https://junior.forum.robocup.org/c/robocupjunior-onstage/7 "newtab"). The OnStage 2027 scoresheets are available below.
 
 {{< league-actions >}}
 {{< league-btn url="https://robocup-junior.github.io/onstage-rules/main/onstage_rules.html" text="Rules 2027 (HTML)" accent="true" newtab="true" >}}
 {{< league-btn url="https://robocup-junior.github.io/onstage-rules/main/onstage_rules.pdf" text="Rules 2027 (PDF)" >}}
-{{< league-btn url="https://drive.google.com/file/d/1jvwE1jxAhvRmbydkWktdPckta_eg8yQ-/view?usp=sharing" text="2026 scoresheets (PDF)" newtab="true" >}}
+{{< league-btn url="https://robocup-junior.github.io/onstage-rules/master/scoresheets.pdf" text="2027 scoresheets (PDF)" newtab="true" >}}
 {{< /league-actions >}}
 {{< /league-section >}}
 
