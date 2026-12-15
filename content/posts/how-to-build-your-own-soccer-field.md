@@ -31,7 +31,7 @@ The Soccer Committee also publishes a CAD model of the field and goals as a STEP
 {{< /wp-prose >}}
 
 {{< wp-buttons >}}
-{{< wp-button-item url="https://github.com/robocup-junior/soccer-rules/blob/master/media/CAD/SoccerField_202605.step" text="Download the CAD model (STEP, 140 KB)" >}}
+{{< wp-button-item url="https://raw.githubusercontent.com/robocup-junior/soccer-rules/refs/heads/master/media/CAD/SoccerField_202605.step" text="Download the CAD model (STEP, 140 KB)" >}}
 {{< wp-button-item url="https://3dviewer.net/#model=https://raw.githubusercontent.com/robocup-junior/soccer-rules/refs/heads/master/media/CAD/SoccerField_202605.step" text="Preview the field in 3D" >}}
 {{< /wp-buttons >}}
 
