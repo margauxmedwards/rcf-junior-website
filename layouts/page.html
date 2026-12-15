@@ -34,6 +34,8 @@
 {{ $pageMetadata := index (index hugo.Data "wordpress-pages") (printf "%v" .Params.wordpress_id) }}
 {{ $layout := "two-columns-right" }}
 {{ with $pageMetadata }}{{ $layout = .layout }}{{ end }}
+{{- /* New pages (no WordPress data) can set "page_layout" in front matter, e.g. "one-column". */ -}}
+{{ with .Params.page_layout }}{{ $layout = . }}{{ end }}
 <div id="content" class="cryout"><div id="container" class="{{ $layout }}">
   <main id="main" class="main">
     <article class="page type-page status-publish hentry">
