@@ -177,6 +177,8 @@ published volume read-only and serves `/srv/site/current`. It joins the
 NPM proxy host 13 changes its upstream from `website_junior:80` to
 `junior-site:80`. The change is made in the NPM admin UI, because NPM
 regenerates `proxy_host/*.conf` from its database. The certificate stays.
+Host 13 currently also serves plain HTTP without redirecting. Turn on "Force
+SSL" in the same change, so `http://junior.robocup.org/` redirects to HTTPS.
 
 ### Where the infrastructure lives
 
@@ -193,8 +195,10 @@ below.
   record and the wildcard certificate `npm-3` cover `*.dev.s1.robocup.org`, so
   no DNS record or new certificate is needed.
 - Add an NPM proxy host for `old-junior.dev.s1.robocup.org` forwarding to
-  `website_junior:80`, using certificate `npm-3`, with an NPM access
-  list (basic auth) and an `X-Robots-Tag: noindex` header.
+  `website_junior:80`, using certificate `npm-3` with "Force SSL" on, an NPM
+  access list (basic auth) and an `X-Robots-Tag: noindex` header. Plain HTTP
+  only redirects to HTTPS, so the basic auth password never travels
+  unencrypted.
 - Change WordPress `home` and `siteurl` to `https://old-junior.dev.s1.robocup.org` in
   the database, for example with `wp option update` inside the container.
 - Change `ORIGIN` in `scripts/import-wordpress.py` to the new hostname. Since
@@ -245,7 +249,8 @@ a content freeze:
    NPM host 13 to `junior-site`.
 4. Check `https://junior.robocup.org/`, `/feed/`, a few old post URLs, a PDF
    under `/wp-content/uploads/`, and that GoatCounter records a visit.
-   Check that `old-junior.dev.s1.robocup.org` asks for a password.
+   Check that `old-junior.dev.s1.robocup.org` asks for a password, and that
+   `http://` on both hostnames redirects to `https://`.
 
 To roll back the cutover, switch NPM host 13 back to `website_junior` and
 restore the WordPress `home` and `siteurl` values.
