@@ -1,7 +1,9 @@
+import base64
 import contextlib
 import importlib.util
 import io
 import json
+import os
 import sys
 import tempfile
 import unittest
@@ -56,7 +58,8 @@ class ImportTests(unittest.TestCase):
     def test_all_collection_pages_are_read_from_wordpress_page_count(self):
         calls = []
 
-        def open_url(url, timeout):
+        def open_url(request, timeout):
+            url = request.full_url
             calls.append(url)
             page = int(url.split("page=")[-1])
             return Response([{"id": page}], 6)
@@ -66,6 +69,31 @@ class ImportTests(unittest.TestCase):
         self.assertEqual([item["id"] for item in items], list(range(1, 7)))
         self.assertEqual(len(calls), 6)
         self.assertIn("_fields=id,source_url&per_page=100&page=6", calls[-1])
+
+    def test_wordpress_requests_carry_basic_auth_from_environment(self):
+        with (mock.patch.dict(os.environ, {"WORDPRESS_AUTH": "editor:s3cret"}),
+              mock.patch.object(importer.urllib.request, "urlopen") as urlopen):
+            importer.open_url(importer.ORIGIN + "/wp-json/wp/v2/pages")
+        request = urlopen.call_args.args[0]
+        self.assertEqual(request.get_header("Authorization"),
+                         "Basic " + base64.b64encode(b"editor:s3cret").decode())
+
+    def test_other_hosts_never_receive_wordpress_credentials(self):
+        with (mock.patch.dict(os.environ, {"WORDPRESS_AUTH": "editor:s3cret"}),
+              mock.patch.object(importer.urllib.request, "urlopen") as urlopen):
+            importer.open_url("https://secure.gravatar.com/avatar/abc?s=192")
+        self.assertIsNone(urlopen.call_args.args[0].get_header("Authorization"))
+
+    def test_no_credentials_without_environment(self):
+        with (mock.patch.dict(os.environ, {}, clear=True),
+              mock.patch.object(importer.urllib.request, "urlopen") as urlopen):
+            importer.open_url(importer.ORIGIN + "/wp-json/wp/v2/pages")
+        self.assertIsNone(urlopen.call_args.args[0].get_header("Authorization"))
+
+    def test_uploads_on_old_hostname_are_localized(self):
+        content = '<img src="https://old-junior.dev.s1.robocup.org/wp-content/uploads/2026/12/a.png">'
+        self.assertEqual(importer.UPLOAD_RE.findall(content),
+                         ["https://old-junior.dev.s1.robocup.org/wp-content/uploads/2026/12/a.png"])
 
     def test_existing_markdown_page_also_requires_overwrite(self):
         page = {"slug": "about"}

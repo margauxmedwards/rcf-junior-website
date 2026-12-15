@@ -70,9 +70,10 @@ If either listing cannot be fetched or parsed, the build uses its saved copy
 in `data/robocup_events.json`. Rebuild and deploy the site to publish new
 events. Edit that file if the saved copy needs updating.
 
-To review a fresh export of published pages and posts from
-`junior.robocup.org`, run
-`python3 scripts/import-wordpress.py --output-dir /path/to/new-directory`.
+The old WordPress site now runs at `https://old-junior.dev.s1.robocup.org`,
+behind a password that maintainers share. To review a fresh export of its
+published pages and posts, run
+`WORDPRESS_AUTH=user:password python3 scripts/import-wordpress.py --output-dir /path/to/new-directory`.
 The directory must not exist yet. The export contains HTML, media and metadata.
 It does not convert content to Markdown. Compare it with the site and apply
 the changes you need by hand. The importer reads the WordPress API at that

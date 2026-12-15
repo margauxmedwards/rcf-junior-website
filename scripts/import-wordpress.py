@@ -1,9 +1,11 @@
 #!/usr/bin/env python3
 """Import published WordPress content and referenced uploads into Hugo."""
 import argparse
+import base64
 import concurrent.futures
 import html
 import json
+import os
 import re
 import urllib.error
 import urllib.parse
@@ -13,20 +15,28 @@ from pathlib import Path
 from latest_posts import SETTINGS as LATEST_POST_CATEGORIES, refresh_latest_post_blocks
 from forum_feed_blocks import FORUM_CONTENT_FILES, FORUM_FALLBACK_FILE, refresh_forum_blocks
 
-ORIGIN = 'https://junior.robocup.org'
+ORIGIN = 'https://old-junior.dev.s1.robocup.org'
 ROOT = Path(__file__).resolve().parent.parent
-UPLOAD_RE = re.compile(r'(?<![\w:])(?:https?:)?//junior\.robocup\.org/wp-content/uploads/[^\s\"\'<>),]+')
+UPLOAD_RE = re.compile(r'(?<![\w:])(?:https?:)?//(?:old-junior\.dev\.s1\.|junior\.)robocup\.org/wp-content/uploads/[^\s\"\'<>),]+')
 POST_IMAGE_SIZES = ('kahuna-featured', 'kahuna-featured-half', 'kahuna-featured-third')
 
+def open_url(url, timeout=45):
+    """Open a URL, sending WORDPRESS_AUTH as basic auth only to the WordPress host."""
+    request = urllib.request.Request(url)
+    auth = os.environ.get('WORDPRESS_AUTH')
+    if auth and urllib.parse.urlsplit(url).hostname == urllib.parse.urlsplit(ORIGIN).hostname:
+        request.add_header('Authorization', 'Basic ' + base64.b64encode(auth.encode()).decode())
+    return urllib.request.urlopen(request, timeout=timeout)
+
 def read_json(path):
-    with urllib.request.urlopen(ORIGIN + '/wp-json/wp/v2/' + path, timeout=45) as response:
+    with open_url(ORIGIN + '/wp-json/wp/v2/' + path) as response:
         return json.load(response)
 
 def read_paginated(path):
     """Read all WordPress collection pages using the server's page count."""
     separator = '&' if '?' in path else '?'
     first_path = f'{path}{separator}per_page=100&page=1'
-    with urllib.request.urlopen(ORIGIN + '/wp-json/wp/v2/' + first_path, timeout=45) as response:
+    with open_url(ORIGIN + '/wp-json/wp/v2/' + first_path) as response:
         items = json.load(response)
         total_pages = int(response.headers.get('X-WP-TotalPages', '1'))
     for page in range(2, total_pages + 1):
@@ -45,7 +55,7 @@ def download(url, root=None):
         return url, None
     try:
         request_url = urllib.parse.quote(url.replace('http://', 'https://', 1), safe=':/%?&=+#')
-        with urllib.request.urlopen(request_url, timeout=45) as response:
+        with open_url(request_url) as response:
             data = response.read()
         path.parent.mkdir(parents=True, exist_ok=True)
         path.write_bytes(data)
@@ -60,7 +70,7 @@ def download_avatar(author_id, url, root=None):
     query['s'] = '192'
     url = urllib.parse.urlunsplit(parsed._replace(query=urllib.parse.urlencode(query)))
     try:
-        with urllib.request.urlopen(url, timeout=45) as response:
+        with open_url(url) as response:
             data = response.read()
             content_type = response.headers.get_content_type()
         extension = {'image/jpeg': 'jpg', 'image/png': 'png', 'image/webp': 'webp'}.get(content_type, 'img')
