@@ -1,0 +1,58 @@
+#!/bin/sh
+# Usage: publish-junior-site <artifact-dir> <commit-sha>
+# Copies a built site into a new release and switches `current` to it.
+# Any failure leaves `current` untouched.
+set -eu
+umask 022
+
+if [ "$#" -ne 2 ]; then
+    echo "Usage: publish-junior-site <artifact-dir> <commit-sha>" >&2
+    exit 2
+fi
+artifact=$1
+commit=$2
+publish_root=${PUBLISH_ROOT:-/publish}
+
+if ! printf '%s\n' "$commit" | grep -Eqx '[0-9a-f]{40}'; then
+    echo "Not a full commit SHA: $commit" >&2
+    exit 1
+fi
+if [ ! -d "$artifact" ]; then
+    echo "Artifact directory not found: $artifact" >&2
+    exit 1
+fi
+if [ ! -f "$artifact/index.html" ]; then
+    echo "Artifact has no index.html: $artifact" >&2
+    exit 1
+fi
+
+staging=$(mktemp -d "$publish_root/releases/build.XXXXXX")
+cleanup() {
+    if [ -n "$staging" ]; then
+        rm -rf "$staging"
+    fi
+}
+trap cleanup EXIT INT TERM
+
+cp -R "$artifact/." "$staging/"
+# mktemp creates the release root as 0700; nginx serves it under another UID.
+chmod 0755 "$staging"
+
+release="${commit}-$(basename "$staging")"
+printf '%s\n' "$commit" > "$staging/.junior-release"
+mv "$staging" "$publish_root/releases/$release"
+staging=
+previous=$(readlink "$publish_root/current" || true)
+ln -s "releases/$release" "$publish_root/.current.$$"
+mv -Tf "$publish_root/.current.$$" "$publish_root/current"
+
+# Keep the current and previous releases to bound disk use. Remove only
+# directories this publisher marked, after the switch succeeded.
+for candidate in "$publish_root"/releases/*; do
+    [ -f "$candidate/.junior-release" ] || continue
+    [ "$candidate" = "$publish_root/releases/$release" ] && continue
+    [ "releases/$(basename "$candidate")" = "$previous" ] && continue
+    rm -rf "$candidate"
+done
+
+echo "Published $commit as $release"
