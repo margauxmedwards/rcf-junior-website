@@ -28,7 +28,7 @@ logs, and no size limit. The built site is about 450 MB.
   a fork, cannot run code on s1 or read any secret.
 - A failed build or test leaves the live site unchanged.
 - The old WordPress site stays reachable for reference at
-  `old.junior.robocup.org`, but is not public.
+  `old-junior.dev.s1.robocup.org`, but is not public.
 - Visitor statistics come from GoatCounter, which is already in
   `layouts/_partials/head.html`.
 
@@ -189,11 +189,13 @@ below.
 
 ### Old WordPress site
 
-- Add a Route 53 record `old.junior.robocup.org` pointing to `s1.robocup.org`.
-- Add an NPM proxy host for `old.junior.robocup.org` forwarding to
-  `website_junior:80`, with its own Let's Encrypt certificate, an NPM access
+- The hostname is `old-junior.dev.s1.robocup.org`. The existing wildcard DNS
+  record and the wildcard certificate `npm-3` cover `*.dev.s1.robocup.org`, so
+  no DNS record or new certificate is needed.
+- Add an NPM proxy host for `old-junior.dev.s1.robocup.org` forwarding to
+  `website_junior:80`, using certificate `npm-3`, with an NPM access
   list (basic auth) and an `X-Robots-Tag: noindex` header.
-- Change WordPress `home` and `siteurl` to `https://old.junior.robocup.org` in
+- Change WordPress `home` and `siteurl` to `https://old-junior.dev.s1.robocup.org` in
   the database, for example with `wp option update` inside the container.
 - Change `ORIGIN` in `scripts/import-wordpress.py` to the new hostname. Since
   basic auth now protects that hostname, the importer reads optional
@@ -238,12 +240,12 @@ a content freeze:
 1. Deploy the `junior-site` stack and runner, register the runner, and run the
    workflow once. Check the site through a temporary NPM host or by sending a
    request to the container from the NPM container.
-2. Create the `old.junior.robocup.org` DNS record, NPM host and certificate.
+2. Create the `old-junior.dev.s1.robocup.org` NPM host.
 3. In one maintenance step, change WordPress `home` and `siteurl` and switch
    NPM host 13 to `junior-site`.
 4. Check `https://junior.robocup.org/`, `/feed/`, a few old post URLs, a PDF
    under `/wp-content/uploads/`, and that GoatCounter records a visit.
-   Check that `old.junior.robocup.org` asks for a password.
+   Check that `old-junior.dev.s1.robocup.org` asks for a password.
 
 To roll back the cutover, switch NPM host 13 back to `website_junior` and
 restore the WordPress `home` and `siteurl` values.
@@ -255,7 +257,8 @@ The user decided:
 - GitHub builds the site and s1 serves it. GitHub Pages is dropped.
 - No previews for now.
 - GoatCounter for statistics.
-- The old WordPress site moves to `old.junior.robocup.org` for the time being.
+- The old WordPress site moves to `old-junior.dev.s1.robocup.org` for the time
+  being, so no new DNS record is needed.
 - The repository stays public, and only appropriate people can change it or
   run deploys.
 
