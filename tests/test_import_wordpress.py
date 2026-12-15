@@ -90,6 +90,32 @@ class ImportTests(unittest.TestCase):
             importer.open_url(importer.ORIGIN + "/wp-json/wp/v2/pages")
         self.assertIsNone(urlopen.call_args.args[0].get_header("Authorization"))
 
+    def test_credentials_are_not_forwarded_on_redirect(self):
+        with (mock.patch.dict(os.environ, {"WORDPRESS_AUTH": "editor:s3cret"}),
+              mock.patch.object(importer.urllib.request, "urlopen") as urlopen):
+            importer.open_url(importer.ORIGIN + "/wp-json/wp/v2/pages")
+        request = urlopen.call_args.args[0]
+        redirected = importer.urllib.request.HTTPRedirectHandler().redirect_request(
+            request, None, 302, "Found", {}, "https://attacker.example/steal")
+        self.assertIsNone(redirected.get_header("Authorization"))
+
+    def test_credentials_require_the_exact_https_origin(self):
+        for url in ("http://old-junior.dev.s1.robocup.org/wp-json/wp/v2/pages",
+                    "https://old-junior.dev.s1.robocup.org:8443/wp-json/wp/v2/pages"):
+            with self.subTest(url=url), \
+                 mock.patch.dict(os.environ, {"WORDPRESS_AUTH": "editor:s3cret"}), \
+                 mock.patch.object(importer.urllib.request, "urlopen") as urlopen:
+                importer.open_url(url)
+                self.assertIsNone(urlopen.call_args.args[0].get_header("Authorization"))
+
+    def test_site_links_on_either_hostname_become_site_relative(self):
+        content = ('<a href="https://old-junior.dev.s1.robocup.org/about/">a</a>'
+                   '<a href="https://junior.robocup.org/rescue/">b</a>'
+                   '<a href="https://forum.robocup.org/c/1">c</a>')
+        self.assertEqual(importer.localize_site_links(content),
+                         '<a href="/about/">a</a><a href="/rescue/">b</a>'
+                         '<a href="https://forum.robocup.org/c/1">c</a>')
+
     def test_uploads_on_old_hostname_are_localized(self):
         content = '<img src="https://old-junior.dev.s1.robocup.org/wp-content/uploads/2026/12/a.png">'
         self.assertEqual(importer.UPLOAD_RE.findall(content),

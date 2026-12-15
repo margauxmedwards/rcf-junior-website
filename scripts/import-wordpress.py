@@ -18,15 +18,21 @@ from forum_feed_blocks import FORUM_CONTENT_FILES, FORUM_FALLBACK_FILE, refresh_
 ORIGIN = 'https://old-junior.dev.s1.robocup.org'
 ROOT = Path(__file__).resolve().parent.parent
 UPLOAD_RE = re.compile(r'(?<![\w:])(?:https?:)?//(?:old-junior\.dev\.s1\.|junior\.)robocup\.org/wp-content/uploads/[^\s\"\'<>),]+')
+SITE_LINK_RE = re.compile(r'https?://(?:old-junior\.dev\.s1\.|junior\.)robocup\.org(?=/(?!wp-content/uploads/))')
 POST_IMAGE_SIZES = ('kahuna-featured', 'kahuna-featured-half', 'kahuna-featured-third')
 
 def open_url(url, timeout=45):
-    """Open a URL, sending WORDPRESS_AUTH as basic auth only to the WordPress host."""
+    """Open a URL, sending WORDPRESS_AUTH as basic auth only to the WordPress origin."""
     request = urllib.request.Request(url)
     auth = os.environ.get('WORDPRESS_AUTH')
-    if auth and urllib.parse.urlsplit(url).hostname == urllib.parse.urlsplit(ORIGIN).hostname:
-        request.add_header('Authorization', 'Basic ' + base64.b64encode(auth.encode()).decode())
+    if auth and urllib.parse.urlsplit(url)[:2] == urllib.parse.urlsplit(ORIGIN)[:2]:
+        # Unredirected headers are not copied to a redirect's new request.
+        request.add_unredirected_header('Authorization', 'Basic ' + base64.b64encode(auth.encode()).decode())
     return urllib.request.urlopen(request, timeout=timeout)
+
+def localize_site_links(content):
+    """Make links to pages on either WordPress hostname site-relative."""
+    return SITE_LINK_RE.sub('', content)
 
 def read_json(path):
     with open_url(ORIGIN + '/wp-json/wp/v2/' + path) as response:
@@ -163,7 +169,7 @@ def main(argv=None):
             'id': post['id'],
             'author': author.get('name'),
             'author_id': post['author'],
-            'terms': [{'name': html.unescape(term['name']), 'slug': term['slug'], 'link': term['link']}
+            'terms': [{'name': html.unescape(term['name']), 'slug': term['slug'], 'link': localize_site_links(term['link'])}
                       for term in terms],
             'images': images,
         }
@@ -197,7 +203,7 @@ def main(argv=None):
                 return match.group(0)
             return '/' + urllib.parse.quote(upload_path(trimmed), safe='/') + url[len(trimmed):]
         content = UPLOAD_RE.sub(replace, content)
-        return re.sub(r'https?://junior\.robocup\.org(?=/(?!wp-content/uploads/))', '', content)
+        return localize_site_links(content)
     for typ, group in [('page', pages), ('post', posts)]:
         for item in group:
             slug = item['slug']
