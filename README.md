@@ -73,9 +73,9 @@ The other WEROB pages use the same ` | ` style: `werob-talks` takes one talk
 per line (`Title | Authors and affiliation | links`) and `werob-index` on
 `content/rcj-werob.md` takes one workshop per line (`Year | Place | links`,
 or `{none}` when nothing was published). Each WEROB page starts with
-`werob-intro`, which also loads the shared WEROB styles
-(`assets/css/werob.css`), and `werob-actions` turns the Markdown links inside
-it into a row of buttons.
+`werob-intro` and sets `"section_css": "werob"` to load the shared WEROB
+styles (`assets/css/sections/werob.css`); `werob-actions` turns the Markdown
+links inside `werob-intro` into a row of buttons.
 
 Pages and posts use `/<slug>/`, based on their filename unless their front
 matter sets a different `url` or `slug`. Categories use `/category/<slug>/`.

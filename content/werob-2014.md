@@ -4,7 +4,8 @@
   "url": "/werob-2014/",
   "wordpress_id": 171,
   "type": "legacy-links",
-  "description": " RoboCupJunior Annual Workshop 2014 schedule  \nReverse Engineering to Teach Scientific Concepts: Biomimetic Robot Systems – Vivek Kumar\nPresentation …"
+  "description": " RoboCupJunior Annual Workshop 2014 schedule  \nReverse Engineering to Teach Scientific Concepts: Biomimetic Robot Systems – Vivek Kumar\nPresentation …",
+  "section_css": "werob"
 }
 
 {{< werob-intro tagline="RoboCupJunior Annual Workshop 2014" where="João Pessoa, Brazil" event="RoboCup 2014" >}}

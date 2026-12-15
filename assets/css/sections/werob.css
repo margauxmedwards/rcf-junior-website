@@ -1,7 +1,7 @@
 /*
  * Workshop on Educational Robotics (WEROB) pages: the main page and the
- * archive year pages. Loaded by the werob-intro shortcode, which each of
- * these pages uses once at the top. Tokens come from rcj-site.css.
+ * archive year pages. Loaded through section_css: werob. Tokens come from
+ * rcj-site.css.
  * Slash-star comments only.
  */
 

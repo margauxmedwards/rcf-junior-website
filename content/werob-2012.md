@@ -4,7 +4,8 @@
   "url": "/werob-2012/",
   "wordpress_id": 157,
   "type": "legacy-links",
-  "description": " RoboCupJunior Annual Workshop 2012 schedule RoboCupJunior Annual Workshop 2012 presented paper  \nKeynote: Children learning robotics easily, Fernando …"
+  "description": " RoboCupJunior Annual Workshop 2012 schedule RoboCupJunior Annual Workshop 2012 presented paper  \nKeynote: Children learning robotics easily, Fernando …",
+  "section_css": "werob"
 }
 
 {{< werob-intro tagline="RoboCupJunior Annual Workshop 2012" where="Mexico City, Mexico" event="RoboCup 2012" >}}

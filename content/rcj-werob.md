@@ -6,7 +6,8 @@
   "wordpress_id": 2084,
   "featured_image": "/wp-content/uploads/2018/02/27960913516_d1570873a3_z.jpg",
   "type": "legacy-links",
-  "description": "RoboCupJunior Workshop on Educational Robotics (an event co-located with the RoboCup Symposium) The use of robotics for educational purposes has been pursued …"
+  "description": "RoboCupJunior Workshop on Educational Robotics (an event co-located with the RoboCup Symposium) The use of robotics for educational purposes has been pursued …",
+  "section_css": "werob"
 }
 
 {{< werob-intro tagline="The RoboCupJunior Workshop on Educational Robotics (WEROB): an event co-located with the RoboCup Symposium" >}}

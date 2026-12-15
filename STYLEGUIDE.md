@@ -259,8 +259,6 @@ Before publishing a page or template change, check:
     `getting-started`)
   - one page: `assets/css/pages/<content file name>.css`, loaded
     automatically (e.g. `pages/history.css` for `content/history.md`)
-  - a component used across sections: keep its CSS with the shortcode that
-    uses it (`werob-intro` loads `werob.css`)
   Don't add inline `<style>` blocks to content.
 - `hugo server` only notices a newly created stylesheet after a restart.
 - Section shortcodes are prefixed by section: `about-`, `league-`, `gs-`,

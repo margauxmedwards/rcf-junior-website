@@ -4,7 +4,8 @@
   "url": "/werob-2016/",
   "wordpress_id": 182,
   "type": "legacy-links",
-  "description": " RoboCupJunior Annual Workshop 2016 schedule  \nNovel Implementation of a Line Follower with a Smartphone for the RoboCupJunior Rescue Secondary Category …"
+  "description": " RoboCupJunior Annual Workshop 2016 schedule  \nNovel Implementation of a Line Follower with a Smartphone for the RoboCupJunior Rescue Secondary Category …",
+  "section_css": "werob"
 }
 
 {{< werob-intro tagline="RoboCupJunior Annual Workshop 2016" where="Leipzig, Germany" event="RoboCup 2016" >}}

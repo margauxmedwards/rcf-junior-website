@@ -3,7 +3,8 @@
   "date": "2017-12-16T04:34:37",
   "url": "/werob-2015/",
   "wordpress_id": 178,
-  "type": "legacy-links"
+  "type": "legacy-links",
+  "section_css": "werob"
 }
 
 {{< werob-intro tagline="RoboCupJunior Annual Workshop 2015" where="Hefei, China" event="RoboCup 2015" >}}

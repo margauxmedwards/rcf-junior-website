@@ -4,7 +4,8 @@
   "url": "/werob-2013/",
   "wordpress_id": 166,
   "type": "legacy-links",
-  "description": " RoboCupJunior Annual Workshop 2013 schedule Everyone to Robotics: an educational robotics project in Argentina – Roger Alejandro Munizaga, Cristian …"
+  "description": " RoboCupJunior Annual Workshop 2013 schedule Everyone to Robotics: an educational robotics project in Argentina – Roger Alejandro Munizaga, Cristian …",
+  "section_css": "werob"
 }
 
 {{< werob-intro tagline="RoboCupJunior Annual Workshop 2013" where="Eindhoven, Netherlands" event="RoboCup 2013" >}}

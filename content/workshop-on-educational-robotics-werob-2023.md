@@ -4,7 +4,8 @@
   "url": "/workshop-on-educational-robotics-werob-2023/",
   "wordpress_id": 1800,
   "type": "legacy-links",
-  "description": "Type Name(s) Title 8:45 – 9:00 Welcome Cédric Buche, Alessandra Rossi, Marco Simoes, Ubbo Visser Greetings, statistics and best paper candidates 9:00 …"
+  "description": "Type Name(s) Title 8:45 – 9:00 Welcome Cédric Buche, Alessandra Rossi, Marco Simoes, Ubbo Visser Greetings, statistics and best paper candidates 9:00 …",
+  "section_css": "werob"
 }
 
 {{< werob-intro tagline="An event co-located with the RoboCup 2023 Symposium" where="Bordeaux, France" event="RoboCup 2023" >}}

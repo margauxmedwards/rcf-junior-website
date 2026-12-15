@@ -4,7 +4,8 @@
   "url": "/workshop-on-educational-robotics-werob-2019/",
   "wordpress_id": 820,
   "type": "legacy-links",
-  "description": " Schedule  Workshop on Educational Robotics 2019 8:50–9:00 Welcome and Greetings (RoboCup Symposium) 9:00–9:50 Keynote 1: A Brief History of RoboCup and a …"
+  "description": " Schedule  Workshop on Educational Robotics 2019 8:50–9:00 Welcome and Greetings (RoboCup Symposium) 9:00–9:50 Keynote 1: A Brief History of RoboCup and a …",
+  "section_css": "werob"
 }
 
 {{< werob-intro tagline="An event co-located with the RoboCup 2019 Symposium" where="Sydney, Australia" event="RoboCup 2019" >}}
