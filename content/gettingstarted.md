@@ -88,10 +88,10 @@ Weighing up RoboCupJunior against other programs such as FIRST, VEX or the World
 {{< /wp-prose >}}
 
 {{< gs-steps >}}
-1.  **Find your region.** RoboCupJunior has **over 40 active regions**. Your Regional Representative can tell you about local events, divisions and dates.
-2.  **Choose a league.** Read the league pages above and pick the challenge that excites your team. Most teams start in an entry-level division.
-3.  **Form your team and choose a robot.** Any platform is welcome, from classroom kits to custom builds. [Starting a Team](/robocup-beginners-guide/) covers platforms, costs, practice fields and tutorials.
-4.  **Find a local event.** Ask your Regional Representative, or see [RoboCup Events](/events/) for upcoming competitions.
+1.  **Choose a league.** Read the league pages above and pick the challenge that excites your team. Most teams start in an entry-level division.
+2.  **Form your team and choose a robot.** Any platform is welcome, from classroom kits to custom builds. [Starting a Team](/robocup-beginners-guide/) covers platforms, costs, practice fields and tutorials.
+3.  **Start building and learning.** You don’t need anyone’s permission to start. Build, program and practise at your school or club, using the rules and resources on this site.
+4.  **Get in touch when you’re ready to compete.** If your region has a Regional Representative, they can tell you about local events, divisions and dates. If it doesn’t, email us (see below) and we will connect you with others in your area.
 5.  **Join the community.** Ask questions and share what you build on the Forum and Discord.
 {{< /gs-steps >}}
 
@@ -109,8 +109,8 @@ Weighing up RoboCupJunior against other programs such as FIRST, VEX or the World
 Use the search and list beside the map to find your region, or see the [Regional Representatives and Websites list (Google Drive)](https://drive.google.com/file/d/1aIRAKW0iF_Pxi4grYXEGVand2XSj1oLw/view), which has every region and its contact.
 {{< /wp-prose >}}
 
-{{< gs-callout title="Is your region not listed yet?" >}}
-We are always looking to welcome new regions. See [Bringing RoboCupJunior to a New Region](/qualification/#bringing-robocupjunior-to-a-new-region).
+{{< gs-callout title="No Regional Representative in your region?" >}}
+Many regions don’t have one yet, and that’s fine. Start RoboCupJunior activities at your own school or club, and invite other schools in your area to start too. When you feel ready to compete, email the RoboCupJunior Executive Committee at junior_execs \[@\] lists.robocup.org. We can put you in touch with organisations and schools already doing RoboCup in your region, and help you set up a Regional Representative from there. See [Bringing RoboCupJunior to a New Region](/qualification/#bringing-robocupjunior-to-a-new-region).
 {{< /gs-callout >}}
 
 {{< wp-prose >}}
@@ -120,15 +120,49 @@ The season is a pathway: teams start at **local competitions and workshops**, mo
 
 [Qualification and Competitions](/qualification/) explains how teams qualify, and how to take part in Open and Invitational events outside your region.
 
+## Frequently Asked Questions
+{{< /wp-prose >}}
+
+<div class="gs-faqs">
+
+{{< gs-faq q="Do we need to contact our Regional Representative before we start?" >}}
+No. Anyone can start RoboCupJunior: form a team, pick a league and start building with the rules and resources on this site. Get in touch with your Regional Representative when you want to find events or start competing.
+{{< /gs-faq >}}
+
+{{< gs-faq q="Our region doesn’t have a Regional Representative. Can we still take part?" >}}
+Yes. Start at your school or club, and encourage other schools nearby to start too. When you are ready to compete, email junior_execs \[@\] lists.robocup.org. The RoboCupJunior Executive Committee can connect you with organisations and schools doing RoboCup in your region, help you find Opens and SuperRegional events to enter as your first competition, and help you set up a Regional Representative. Entry to the International Competition is only through official regions.
+{{< /gs-faq >}}
+
+{{< gs-faq q="Do we need a competition to take part?" >}}
+No. Many schools run RoboCupJunior challenges as a class unit, a club or a workshop without entering a competition. Competitions are a great goal, but the learning happens in the building.
+{{< /gs-faq >}}
+
+{{< gs-faq q="Can we enter events in other regions?" >}}
+Yes, many regions and SuperRegional events have Open or Invitational events for teams from elsewhere. They make a great first competition and help you towards qualifying for international events, although entry to the International Competition itself is only through official regions. See [Taking Part in Other Competitions](/qualification/#other-competitions).
+{{< /gs-faq >}}
+
+{{< gs-faq q="How old do students need to be?" >}}
+For the International Competition, students must be 14 to 19 on 1 July of the competition year. Many local and regional events welcome younger students, often in entry-level divisions.
+{{< /gs-faq >}}
+
+{{< gs-faq q="Do we need an expensive robot?" >}}
+No. Any platform is allowed, and classroom kits are a great start. Rescue Simulation needs no robot at all. See [Starting a Team](/robocup-beginners-guide/) for platforms and costs.
+{{< /gs-faq >}}
+
+</div>
+
+{{< gs-path >}}
+
+{{< wp-prose >}}
 ## Where to Next?
 {{< /wp-prose >}}
 
 {{< gs-next >}}
 - **[Starting a Team](/robocup-beginners-guide/)** Forming a team, choosing a platform, costs, practice fields and tutorials for every league.
-- **[Qualification and Competitions](/qualification/)** The season, qualification, and events outside your region.
 - **[For Educators](/for-educators/)** Why robotics works in schools, and how to start a program.
+- **[RoboCupJunior at Your School](/robocupjunior-at-your-school/)** A practical guide to running a program: equipment, practice fields and a school-year plan.
+- **[Qualification and Competitions](/qualification/)** The season, qualification, and events outside your region.
 - **[Your First Competition](/your-first-competition/)** What to expect, from registration and packing to the closing ceremony.
-- **[The RoboCupJunior Spirit](/robocupjunior-spirit/)** Compete hard, help each other, and learn together.
 {{< /gs-next >}}
 
 {{< wp-prose >}}

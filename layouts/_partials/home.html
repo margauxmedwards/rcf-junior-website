@@ -72,7 +72,7 @@
       <h2 id="rcjh-journey">{{ .heading }}</h2>
       {{ with .intro }}<p>{{ . }}</p>{{ end }}
     </header>
-    <ol class="rcjh-grid rcjh-grid-4 rcjh-plain rcjh-steps">
+    <ol class="rcjh-grid rcjh-grid-{{ .columns | default "4" }} rcjh-plain rcjh-steps">
       {{ range .cards }}
       <li><a class="rcjh-step" href="{{ .url | relURL }}">
         <span class="rcjh-step-num" aria-hidden="true">{{ .number }}</span>

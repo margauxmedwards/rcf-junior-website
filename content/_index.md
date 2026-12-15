@@ -95,34 +95,49 @@
     },
     "journey": {
       "heading": "Start your journey",
-      "intro": "Whether you are a student, parent, teacher or mentor, these guides take you from your first robot to your first competition and beyond.",
+      "intro": "Start at your school or club, grow your program, then take your teams to competitions. Whether you are a student, parent, teacher or mentor, these guides take you step by step.",
+      "columns": "3",
       "cards": [
         {
-          "url": "/robocup-beginners-guide/",
+          "url": "/gettingstarted/",
           "number": "1",
+          "title": "How to Get Started",
+          "text": "What RoboCupJunior is, who can take part, and how to choose a league.",
+          "link_label": "Read more →"
+        },
+        {
+          "url": "/robocup-beginners-guide/",
+          "number": "2",
           "title": "Starting a Team",
           "text": "Form a team, choose a robot, keep costs down and find tutorials for your league.",
           "link_label": "Read more →"
         },
         {
+          "url": "/for-educators/",
+          "number": "3",
+          "title": "For Educators",
+          "text": "Why robotics works in schools, and how to start a program with your students.",
+          "link_label": "Read more →"
+        },
+        {
+          "url": "/robocupjunior-at-your-school/",
+          "number": "4",
+          "title": "RoboCupJunior at Your School",
+          "text": "Plan a season, set up practice fields and run sessions through the school year.",
+          "link_label": "Read more →"
+        },
+        {
           "url": "/qualification/",
-          "number": "2",
+          "number": "5",
           "title": "Qualification and Competitions",
-          "text": "How the season works, how regions qualify teams, and how to enter events outside your region.",
+          "text": "When you are ready to compete: how the season works, how regions qualify teams, and Opens and SuperRegionals.",
           "link_label": "Read more →"
         },
         {
           "url": "/your-first-competition/",
-          "number": "3",
+          "number": "6",
           "title": "Your First Competition",
           "text": "What to expect at an event, what to pack, and how to handle things going wrong.",
-          "link_label": "Read more →"
-        },
-        {
-          "url": "/for-educators/",
-          "number": "4",
-          "title": "For Educators",
-          "text": "Why robotics works in schools, and how to start a program with your students.",
           "link_label": "Read more →"
         }
       ]
@@ -159,12 +174,12 @@
       "text": "From beginner-friendly competitions to research-inspired challenges, RoboCupJunior gives students a pathway to grow their skills, represent their region and join a worldwide robotics community.",
       "buttons": [
         {
-          "url": "/robocup-beginners-guide/",
-          "label": "Start a team"
+          "url": "/gettingstarted/",
+          "label": "Get started"
         },
         {
-          "url": "/gettingstarted/",
-          "label": "Find your region"
+          "url": "/robocupjunior-at-your-school/",
+          "label": "RoboCupJunior at your school"
         }
       ]
     },

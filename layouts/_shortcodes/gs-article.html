@@ -1,0 +1,15 @@
+{{- /* Link to a news article (Getting Started section): a slim clickable
+  row with the post's photo and title. "path" is the post's content path
+  (e.g. "/posts/why-robotics"); optional "kicker" is the small label above
+  the title (default "Read more").
+  Styles: assets/css/sections/getting-started.css (.gs-article). */ -}}
+{{- $p := site.GetPage (.Get "path") -}}
+{{- if not $p }}{{ errorf "gs-article: no page at %q (%s)" (.Get "path") .Position }}{{ end -}}
+<div class="gs-article">
+  {{- with $p.Params.featured_image }}<div class="gs-article-thumb"><img src="{{ . | relURL }}" alt="" loading="lazy" decoding="async"></div>{{ end }}
+  <div class="gs-article-body">
+    <p class="gs-article-kicker">{{ .Get "kicker" | default "Read more" }}</p>
+    <p class="gs-article-title"><a href="{{ $p.RelPermalink }}">{{ $p.LinkTitle }}</a></p>
+  </div>
+  <span class="gs-article-arrow" aria-hidden="true">→</span>
+</div>
