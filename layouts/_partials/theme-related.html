@@ -9,8 +9,8 @@
 {{- range slice "theme-related" "jetpack-related" -}}
   {{- with index (index hugo.Data .) $id -}}
     {{- range . -}}
-      {{- $url := replace .url "https://junior.robocup.org" "" -}}
-      {{- range first 1 (where $posts "Params.url" $url) }}{{ $picks = $picks | append . }}{{ end -}}
+      {{- $url := .url | urls.Parse -}}
+      {{- range first 1 (where $posts "Params.url" $url.Path) }}{{ $picks = $picks | append . }}{{ end -}}
     {{- end -}}
   {{- end -}}
 {{- end -}}
