@@ -33,7 +33,6 @@ html[data-theme="dark"] {
   --rcj-lavender: #8e9ee0;
   --rcj-lavender-text: #b4c0ff; /* link hover: 9.7:1                       */
   --rcj-ink: #3a4358;           /* dark buttons: white text 9.9:1          */
-  --rcj-dark-heading: #ffffff;
   --rcj-focus: 3px solid #ff6b9e;
 }
 
