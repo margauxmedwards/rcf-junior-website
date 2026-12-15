@@ -6,6 +6,7 @@
 <title>{{ .Title }}{{ if eq .Kind "term" }} Archives{{ end }} - {{ site.Title }}</title>
 <meta name="description" content="{{ with .Description }}{{ . }}{{ else }}{{ with .Summary }}{{ . | plainify | truncate 160 }}{{ else }}{{ site.Params.description }}{{ end }}{{ end }}">
 <link rel="canonical" href="{{ .Permalink }}">
+{{ if not hugo.IsServer }}<script data-goatcounter="https://robocupjunior.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>{{ end }}
 {{ with .OutputFormats.Get "rss" }}<link rel="alternate" type="application/rss+xml" title="{{ site.Title }}" href="{{ .Permalink }}">{{ end }}
 {{ if eq .Section "posts" }}{{ $jetpack := resources.Get "css/jetpack-related.css" | fingerprint }}<link rel="stylesheet" href="{{ $jetpack.RelPermalink }}" integrity="{{ $jetpack.Data.Integrity }}">{{ end }}
 <link rel="stylesheet" href="/wp-content/plugins/wp-rss-aggregator/core/css/displays.css?ver=5.7.0">
