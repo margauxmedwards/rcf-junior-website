@@ -3,7 +3,8 @@
   "date": "2025-01-31T08:02:21",
   "url": "/rescue/",
   "wordpress_id": 2299,
-  "featured_image": "/wp-content/uploads/2017/12/DSC05231.jpg"
+  "featured_image": "/wp-content/uploads/2017/12/DSC05231.jpg",
+  "section_css": "league"
 }
 
 {{< league-intro logo="/wp-content/uploads/2025/01/logo.png" logo-alt="RoboCupJunior Rescue logo" >}}

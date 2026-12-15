@@ -1,5 +1,5 @@
 /* League pages (Soccer, Rescue, Rescue Line/Maze/Simulation, OnStage).
-   Loaded once per page by the league-intro shortcode. Every rule is scoped to
+   Loaded on the league pages through section_css. Every rule is scoped to
    an .lg-* class so other pages are not affected. Tokens: rcj-site.css.
    Rules: STYLEGUIDE.md. Slash-star comments only. */
 

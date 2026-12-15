@@ -4,7 +4,8 @@
   "url": "/rcj-rescue-maze/",
   "wordpress_id": 227,
   "featured_image": "/wp-content/uploads/2026/01/53667960461_ee7041312e_o-scaled.jpg",
-  "description": "RoboCupJunior Rescue Maze The robot needs to search through a maze for victims. The robot should not find the fastest path through the maze; instead, it should …"
+  "description": "RoboCupJunior Rescue Maze The robot needs to search through a maze for victims. The robot should not find the fastest path through the maze; instead, it should …",
+  "section_css": "league"
 }
 
 {{< league-intro tagline="Come prepared to be the most successful rescue team." >}}

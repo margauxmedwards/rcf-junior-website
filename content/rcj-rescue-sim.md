@@ -4,7 +4,8 @@
   "url": "/rcj-rescue-sim/",
   "wordpress_id": 1114,
   "featured_image": "/wp-content/uploads/2025/01/simulation.png",
-  "description": "RCJ Rescue Simulation (Webots-Erebus) The RoboCupJunior Rescue Simulation provides exciting new learning opportunities with a newly developed platform …"
+  "description": "RCJ Rescue Simulation (Webots-Erebus) The RoboCupJunior Rescue Simulation provides exciting new learning opportunities with a newly developed platform …",
+  "section_css": "league"
 }
 
 {{< league-intro tagline="Come prepared to be the most successful rescue team." >}}

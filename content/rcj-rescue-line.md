@@ -4,7 +4,8 @@
   "url": "/rcj-rescue-line/",
   "wordpress_id": 223,
   "featured_image": "/wp-content/uploads/2017/12/line.jpg",
-  "description": "RoboCupJunior Rescue Line The Rescue Line challenge involves a search and rescue challenge where an autonomous robot has to follow a black line while overcoming …"
+  "description": "RoboCupJunior Rescue Line The Rescue Line challenge involves a search and rescue challenge where an autonomous robot has to follow a black line while overcoming …",
+  "section_css": "league"
 }
 
 {{< league-intro tagline="Come prepared to be the most successful rescue team." >}}

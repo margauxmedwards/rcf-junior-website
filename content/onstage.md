@@ -4,7 +4,8 @@
   "url": "/onstage/",
   "wordpress_id": 83,
   "featured_image": "/wp-content/uploads/2017/12/DSC05001.jpg",
-  "type": "legacy-links"
+  "type": "legacy-links",
+  "section_css": "league"
 }
 
 {{< league-intro logo="/wp-content/uploads/2025/01/logo_onstage.png" logo-alt="RoboCupJunior OnStage logo" >}}

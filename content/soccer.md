@@ -3,7 +3,8 @@
   "date": "2017-12-15T14:58:05",
   "url": "/soccer/",
   "wordpress_id": 79,
-  "featured_image": "/wp-content/uploads/2017/12/DSC04977.jpg"
+  "featured_image": "/wp-content/uploads/2017/12/DSC04977.jpg",
+  "section_css": "league"
 }
 
 {{< league-intro tagline="Where autonomous robots compete on the field" >}}
@@ -30,8 +31,8 @@ Robots have stricter weight limits but larger size allowances. They track an inf
 {{< /league-grid >}}
 
 {{< league-actions >}}
-{{< league-btn url="https://robocup-junior.github.io/soccer-rules/2027-soccer-draft-rules/rules.pdf" text="Soccer rules (PDF)" accent="true" >}}
-{{< league-btn url="https://robocup-junior.github.io/soccer-rules/2027-soccer-draft-rules/rules.html" text="Soccer rules (HTML)" >}}
+{{< league-btn url="https://robocup-junior.github.io/soccer-rules/2027-soccer-draft-rules/rules.pdf" text="Soccer rules 2027 draft (PDF)" accent="true" >}}
+{{< league-btn url="https://robocup-junior.github.io/soccer-rules/2027-soccer-draft-rules/rules.html" text="Soccer rules 2027 draft (HTML)" >}}
 {{< league-btn url="https://robocup-junior.github.io/soccer-rules/master/scoring.html" text="Rubrics and award criteria" >}}
 {{< /league-actions >}}
 {{< /league-section >}}
