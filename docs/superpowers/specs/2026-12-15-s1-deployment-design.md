@@ -212,13 +212,16 @@ below.
 
 ### Repository access
 
-- Organization base permission stays `none`. A maintainers team gets Admin or
-  Maintain on this repository. An editors team gets Write.
+- Organization base permission stays `none`. The maintainers are the
+  `rcf-execs` team ("RoboCup Federation Execs Representing RoboCupJunior":
+  mrshu, rbonill, ChristianH99, willplum, tatianapazelli, margauxmedwards,
+  tlinnemann), which already has Admin on this repository. An editors team
+  gets Write; who belongs in it is still open.
 - A ruleset on `main`: changes only through pull requests, one approval,
   required checks from the pull request workflow, no force pushes and no
   deletion.
-- `.github/CODEOWNERS` assigns `.github/` and `infra/` to the maintainers team,
-  and the ruleset requires code owner review.
+- `.github/CODEOWNERS` assigns `.github/` and `infra/` to
+  `@robocup-junior/rcf-execs`, and the ruleset requires code owner review.
 - Fork pull request workflows need approval for all outside contributors.
 
 ### Removals
