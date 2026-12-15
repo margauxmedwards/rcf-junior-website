@@ -8,7 +8,8 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 PAGES = ["gettingstarted", "robocup-beginners-guide", "qualification",
-         "your-first-competition", "for-educators", "robocupjunior-spirit"]
+         "your-first-competition", "for-educators", "robocupjunior-spirit",
+         "robocupjunior-at-your-school"]
 # Anchors that other pages, the resource finder or the homepage link to.
 ANCHORS = {
     "gettingstarted": ["league-soccer", "league-rescue", "league-onstage"],

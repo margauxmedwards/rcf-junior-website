@@ -60,7 +60,7 @@ html[data-theme="dark"] :is(
    #12205a used before) clashed with the blue-grey dark page. In dark mode
    they use slate tones of the same hue as the page, a step lighter than the
    cards, and are set apart by borders rather than by colour.
-   White text on #1b2440 is 15.6:1. */
+   White text on #1b2440 is 15.3:1. */
 html[data-theme="dark"] :is(.rcjh-band-navy, .lg-section--navy) { background: #1b2440; }
 html[data-theme="dark"] .rcjh-band-navy { border-block: 1px solid #2d3757; }
 html[data-theme="dark"] .lg-section--navy { border: 1px solid #2d3757; }
