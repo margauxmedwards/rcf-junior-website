@@ -30,7 +30,6 @@
 {{- if .IsHome }}
 <script type="application/ld+json">{{ dict "@context" "https://schema.org" "@type" "Organization" "name" site.Title "url" site.BaseURL "logo" (printf "%swp-content/uploads/2024/10/RCjr_high_L.jpg" site.BaseURL) "parentOrganization" (dict "@type" "Organization" "name" "RoboCup Federation" "url" "https://www.robocup.org") | jsonify | safeJS }}</script>
 {{- end }}
-{{ if eq .Section "posts" }}{{ $jetpack := resources.Get "css/jetpack-related.css" | fingerprint }}<link rel="stylesheet" href="{{ $jetpack.RelPermalink }}" integrity="{{ $jetpack.Data.Integrity }}">{{ end }}
 <link rel="stylesheet" href="/wp-content/plugins/wp-rss-aggregator/core/css/displays.css?ver=5.7.0">
 <link rel="stylesheet" href="/wp-content/themes/kahuna-plus/resources/fonts/fontfaces.css?ver=1.8.0">
 {{ $fonts := resources.Get "css/fonts.css" | minify | fingerprint }}
@@ -45,6 +44,7 @@
 <link rel="stylesheet" href="{{ $custom.RelPermalink }}" integrity="{{ $custom.Data.Integrity }}">
 {{ $site := resources.Get "css/rcj-site.css" | minify | fingerprint }}
 <link rel="stylesheet" href="{{ $site.RelPermalink }}" integrity="{{ $site.Data.Integrity }}">
+{{ if or (eq .Section "posts") (eq .Kind "term") (eq .Kind "taxonomy") }}{{ $posts := resources.Get "css/posts.css" | minify | fingerprint }}<link rel="stylesheet" href="{{ $posts.RelPermalink }}" integrity="{{ $posts.Data.Integrity }}">{{ end }}
 {{- /* Styles shared by a group of pages: front matter "section_css": "<name>" loads assets/css/sections/<name>.css */ -}}
 {{ with .Params.section_css }}{{ with resources.Get (printf "css/sections/%s.css" .) }}{{ $s := . | minify | fingerprint }}<link rel="stylesheet" href="{{ $s.RelPermalink }}" integrity="{{ $s.Data.Integrity }}">{{ end }}{{ end }}
 {{- /* Page-specific styles: assets/css/pages/<content file name>.css, if present */ -}}
@@ -62,5 +62,4 @@
   :where(.wp-block-columns.is-layout-flex) { gap: 2em; }
   .kahuna-landing-page #main { padding: 0 !important; }
   nav#mobile-menu.is-open { display: block; top: 0; opacity: 1; }
-  .archive-thumbnail { width: 100%; object-fit: cover; }
 </style>
