@@ -126,27 +126,7 @@ a:focus-visible:hover { outline: var(--rcj-focus); }
 @media (max-width: 800px) { .rcj-banner-plain #header-image-main-inside { height: 100px; } .rcj-banner-plain #header-page-title { padding: 0 16px; } }
 
 /* ---------------------------------------------------------------------------
- * 5. Homepage
- * ------------------------------------------------------------------------- */
-@media (max-width: 720px) {
-  .lp-staticslider .staticslider-caption-title { font-size: 2em; }
-  .staticslider-caption-buttons { display: flex; flex-wrap: wrap; gap: .75em; }
-  a.staticslider-button + a.staticslider-button { margin-left: 0; }
-  a.staticslider-button { margin-top: 1em; }
-}
-@media (max-width: 760px) {
-  .rcjhp-hero-text h2 span { font-size: clamp(1.9rem, 9.5vw, 3.4rem); }
-  .rcjhp-head h2 { overflow-wrap: anywhere; }
-}
-/* Hero photo fills its card instead of setting the card's height */
-.rcjhp-hero-image img { position: absolute; inset: 0; min-height: 0; }
-
-/* News boxes: crop rather than stretch; no justified text */
-.lp-box .lp-box-image > img { object-fit: cover; }
-.lp-boxes-static2 .lp-box-text-inside { text-align: left; }
-
-/* ---------------------------------------------------------------------------
- * 6. Archives, posts and related content
+ * 5. Archives, posts and related content
  * ------------------------------------------------------------------------- */
 #content-masonry .entry-title { display: block !important; }
 .archive-thumbnail { height: auto; aspect-ratio: 16 / 9; }
@@ -154,7 +134,7 @@ a:focus-visible:hover { outline: var(--rcj-focus); }
 .wp-block-latest-posts__featured-image img { contain-intrinsic-size: 300px 200px; }
 
 /* ---------------------------------------------------------------------------
- * 7. Content blocks on small screens
+ * 6. Content blocks on small screens
  * ------------------------------------------------------------------------- */
 @media (max-width: 1024px) {
   #secondary { display: none; }
@@ -179,7 +159,7 @@ a:focus-visible:hover { outline: var(--rcj-focus); }
 .wp-block-table td:first-child { white-space: nowrap; }
 
 /* ---------------------------------------------------------------------------
- * 8. Tinted backgrounds: keep link text readable
+ * 7. Tinted backgrounds: keep link text readable
  * ------------------------------------------------------------------------- */
 .rcj-post-meta > span { background: var(--rcj-surface-2); color: var(--rcj-navy); }
 .rcj-robocup-events__source { opacity: 1; color: var(--rcj-muted); }
@@ -192,7 +172,7 @@ a:focus-visible:hover { outline: var(--rcj-focus); }
 }
 
 /* ---------------------------------------------------------------------------
- * 9. Archive lists (/category/...): compact rows, small thumbnails
+ * 8. Archive lists (/category/...): compact rows, small thumbnails
  * ------------------------------------------------------------------------- */
 @media (min-width: 640px) {
   #content-masonry article.hentry .article-inner { display: grid; grid-template-columns: 240px minmax(0, 1fr); column-gap: 24px; align-items: start; }
