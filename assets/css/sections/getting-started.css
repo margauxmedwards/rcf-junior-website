@@ -1,9 +1,7 @@
 /*
  * Getting Started section: gettingstarted, robocup-beginners-guide,
  * qualification, your-first-competition, for-educators and
- * robocupjunior-spirit. The six pages/<name>.css files for these pages are
- * IDENTICAL: edit gettingstarted.css, then copy it over the other five
- * (tests/test_getting_started.py checks they match).
+ * robocupjunior-spirit. Loaded through section_css: getting-started.
  * Components come from the gs-* shortcodes. Tokens: rcj-site.css.
  * Rules: STYLEGUIDE.md. Slash-star comments only.
  */
