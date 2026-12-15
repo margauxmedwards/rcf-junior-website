@@ -4,14 +4,38 @@
 <link rel="icon" href="/wp-content/uploads/2024/10/cropped-RCJ25Years-192x192.jpg" sizes="192x192">
 <link rel="apple-touch-icon" href="/wp-content/uploads/2024/10/cropped-RCJ25Years-180x180.jpg">
 <title>{{ .Title }}{{ if eq .Kind "term" }} Archives{{ end }} - {{ site.Title }}</title>
-<meta name="description" content="{{ with .Description }}{{ . }}{{ else }}{{ with .Summary }}{{ . | plainify | truncate 160 }}{{ else }}{{ site.Params.description }}{{ end }}{{ end }}">
-<link rel="canonical" href="{{ .Permalink }}">
+<meta name="description" content="{{ with .Description }}{{ . }}{{ else }}{{ with .Summary }}{{ . | plainify | htmlUnescape | truncate 160 }}{{ else }}{{ site.Params.description }}{{ end }}{{ end }}">
+{{- $path := .RelPermalink -}}
+{{- if or .IsHome (eq .Kind "term") (eq .Kind "section") }}{{ with .Paginator }}{{ if gt .PageNumber 1 }}{{ $path = .URL }}{{ end }}{{ end }}{{ end -}}
+{{- $path = strings.TrimPrefix (urls.Parse site.BaseURL).Path $path | strings.TrimPrefix "/" -}}
+{{- $canonical := printf "%s%s" site.BaseURL $path -}}
+<link rel="canonical" href="{{ $canonical }}">
 {{ if not hugo.IsServer }}<script data-goatcounter="https://robocupjunior.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>{{ end }}
-{{ with .OutputFormats.Get "rss" }}<link rel="alternate" type="application/rss+xml" title="{{ site.Title }}" href="{{ .Permalink }}">{{ end }}
+{{ with site.Home.OutputFormats.Get "rss" }}<link rel="alternate" type="application/rss+xml" title="{{ site.Title }} News" href="{{ .Permalink }}">{{ end }}
+{{- $description := .Description | default (.Summary | plainify | htmlUnescape | strings.TrimSpace | truncate 160) | default site.Params.description }}
+{{- $image := .Params.featured_image | default .Params.banner_image | default site.Params.ogImage }}
+<meta property="og:site_name" content="{{ site.Title }}">
+<meta property="og:title" content="{{ if .IsHome }}{{ site.Title }}{{ else }}{{ .Title }}{{ end }}">
+<meta property="og:description" content="{{ $description }}">
+<meta property="og:url" content="{{ $canonical }}">
+<meta property="og:type" content="{{ if eq .Section "posts" }}article{{ else }}website{{ end }}">
+<meta property="og:locale" content="en_US">
+{{- with $image }}
+<meta property="og:image" content="{{ printf "%s%s" site.BaseURL (strings.TrimPrefix "/" .) }}">
+{{- end }}
+<meta name="twitter:card" content="{{ if $image }}summary_large_image{{ else }}summary{{ end }}">
+{{- if eq .Section "posts" }}
+<meta property="article:published_time" content="{{ .Date.Format "2006-01-02T15:04:05Z07:00" }}">
+{{- end }}
+{{- if .IsHome }}
+<script type="application/ld+json">{{ dict "@context" "https://schema.org" "@type" "Organization" "name" site.Title "url" site.BaseURL "logo" (printf "%swp-content/uploads/2024/10/RCjr_high_L.jpg" site.BaseURL) "parentOrganization" (dict "@type" "Organization" "name" "RoboCup Federation" "url" "https://www.robocup.org") | jsonify | safeJS }}</script>
+{{- end }}
 {{ if eq .Section "posts" }}{{ $jetpack := resources.Get "css/jetpack-related.css" | fingerprint }}<link rel="stylesheet" href="{{ $jetpack.RelPermalink }}" integrity="{{ $jetpack.Data.Integrity }}">{{ end }}
 <link rel="stylesheet" href="/wp-content/plugins/wp-rss-aggregator/core/css/displays.css?ver=5.7.0">
 <link rel="stylesheet" href="/wp-content/themes/kahuna-plus/resources/fonts/fontfaces.css?ver=1.8.0">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Source+Sans+Pro:400,300,700|Source+Sans+Pro:|Poppins:|Source+Sans+Pro:100,200,300,400,500,600,700,800,900|Poppins:800|Source+Sans+Pro:400|Poppins:700&amp;ver=1.8.0">
+{{ $fonts := resources.Get "css/fonts.css" | minify | fingerprint }}
+<link rel="stylesheet" href="{{ $fonts.RelPermalink }}" integrity="{{ $fonts.Data.Integrity }}">
+<link rel="preload" href="/fonts/source-sans-pro-400-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/wp-content/themes/kahuna-plus/style.css?ver=1.8.0">
 <link rel="stylesheet" href="/wp-includes/css/dist/block-library/style.min.css">
 {{ $css := resources.Get "css/reference-inline.css" | minify | fingerprint }}
@@ -19,10 +43,16 @@
 <link rel="stylesheet" href="/wp-content/themes/kahuna-plus/plus/schemes/verdant/style.css?ver=1.8.0">
 {{ $custom := resources.Get "css/reference-custom.css" | fingerprint }}
 <link rel="stylesheet" href="{{ $custom.RelPermalink }}" integrity="{{ $custom.Data.Integrity }}">
+{{ $site := resources.Get "css/rcj-site.css" | minify | fingerprint }}
+<link rel="stylesheet" href="{{ $site.RelPermalink }}" integrity="{{ $site.Data.Integrity }}">
+{{- /* Styles shared by a group of pages: front matter "section_css": "<name>" loads assets/css/sections/<name>.css */ -}}
+{{ with .Params.section_css }}{{ with resources.Get (printf "css/sections/%s.css" .) }}{{ $s := . | minify | fingerprint }}<link rel="stylesheet" href="{{ $s.RelPermalink }}" integrity="{{ $s.Data.Integrity }}">{{ end }}{{ end }}
+{{- /* Page-specific styles: assets/css/pages/<content file name>.css, if present */ -}}
+{{ with .File }}{{ with resources.Get (printf "css/pages/%s.css" .ContentBaseName) }}{{ $p := . | minify | fingerprint }}<link rel="stylesheet" href="{{ $p.RelPermalink }}" integrity="{{ $p.Data.Integrity }}">{{ end }}{{ end }}
+{{ if .IsHome }}{{ $home := resources.Get "css/home.css" | minify | fingerprint }}<link rel="stylesheet" href="{{ $home.RelPermalink }}" integrity="{{ $home.Data.Integrity }}">{{ end }}
 <style>
   :root { --wp--preset--font-size--normal: 17px; --wp--preset--font-size--small: 10px; --wp--preset--font-size--medium: 20px; --wp--preset--font-size--large: 27px; --wp--preset--font-size--x-large: 42px; --wp--preset--font-size--larger: 43px; }
   img.emoji { display: inline !important; border: none !important; box-shadow: none !important; height: 1em !important; width: 1em !important; margin: 0 .07em !important; vertical-align: -.1em !important; background: none !important; padding: 0 !important; }
-  img:is([sizes=auto i],[sizes^="auto," i]) { contain-intrinsic-size: 3000px 1500px; }
   body .is-layout-flex { display: flex; }
   .is-layout-flex { flex-wrap: wrap; align-items: center; }
   .is-layout-flex > :is(*, div) { margin: 0; }
@@ -32,5 +62,5 @@
   :where(.wp-block-columns.is-layout-flex) { gap: 2em; }
   .kahuna-landing-page #main { padding: 0 !important; }
   nav#mobile-menu.is-open { display: block; top: 0; opacity: 1; }
-  .archive-thumbnail { width: 100%; height: 330px; object-fit: cover; }
+  .archive-thumbnail { width: 100%; object-fit: cover; }
 </style>
