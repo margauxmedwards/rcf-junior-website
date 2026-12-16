@@ -31,8 +31,8 @@ Robots have stricter weight limits but larger size allowances. They track an inf
 {{< /league-grid >}}
 
 {{< league-actions >}}
-{{< league-btn url="https://robocup-junior.github.io/soccer-rules/2027-soccer-draft-rules/rules.pdf" text="Soccer rules 2027 draft (PDF)" accent="true" >}}
-{{< league-btn url="https://robocup-junior.github.io/soccer-rules/2027-soccer-draft-rules/rules.html" text="Soccer rules 2027 draft (HTML)" >}}
+{{< league-btn url="https://robocup-junior.github.io/soccer-rules/master/rules.pdf" text="Soccer rules (PDF)" accent="true" >}}
+{{< league-btn url="https://robocup-junior.github.io/soccer-rules/master/rules.html" text="Soccer rules (HTML)" >}}
 {{< league-btn url="https://robocup-junior.github.io/soccer-rules/master/scoring.html" text="Rubrics and award criteria" >}}
 {{< /league-actions >}}
 {{< /league-section >}}
