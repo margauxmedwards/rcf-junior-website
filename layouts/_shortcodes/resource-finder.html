@@ -273,7 +273,8 @@ function render(){
   list.slice(0,shown).forEach(function(r){
     var li=el('li','rcjrf-card');
     var h=el('p','rcjrf-card-title'); var a=el('a',null,r.t); a.href=siteURL(r.u); if(/^https?:/.test(r.u)&&r.u.indexOf(location.host)<0){a.rel='noopener';} h.appendChild(a); li.appendChild(h);
-    if(r.a) li.appendChild(el('p','rcjrf-by',r.a));
+    var by=Array.isArray(r.a)?r.a.join(', '):r.a; // skip the author line when the source line already names them
+    if(by && String(r.s||'').indexOf(by)<0) li.appendChild(el('p','rcjrf-by',by));
     li.appendChild(el('p','rcjrf-card-desc',r.d));
     if(r.x){var xp=el('p','rcjrf-extra'); r.x.forEach(function(x,i){if(i) xp.appendChild(document.createTextNode(' · ')); var xa=el('a',null,x[0]); xa.href=siteURL(x[1]); xa.rel='noopener'; xp.appendChild(xa);}); li.appendChild(xp);}
     li.appendChild(el('p','rcjrf-src','From '+r.s));
