@@ -44,7 +44,7 @@ The Rescue Maze sub-league is open to students from **age 14 up to 19** (age as 
 
 <h3 class="lg-h3">Rescue Maze documentation</h3>
 
-For the International competition, teams must prepare the following documentation, including the Technical Video, new in 2025.
+For the International competition, teams must prepare the following documentation, including the Technical Video.
 
 {{< league-actions >}}
 {{< league-btn url="https://rescue.rcj.cloud/documents" text="Rescue Maze documentation and rubrics" >}}

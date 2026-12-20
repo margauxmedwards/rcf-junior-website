@@ -4,12 +4,12 @@
   "url": "/rcj-rescue-sim/",
   "wordpress_id": 1114,
   "featured_image": "/wp-content/uploads/2025/01/simulation.png",
-  "description": "RCJ Rescue Simulation (Webots-Erebus) The RoboCupJunior Rescue Simulation provides exciting new learning opportunities with a newly developed platform …",
+  "description": "RCJ Rescue Simulation (Webots-Erebus): program a virtual robot to explore and map a maze and identify victims, with no robot hardware needed.",
   "section_css": "league"
 }
 
 {{< league-intro tagline="Come prepared to be the most successful rescue team." >}}
-**RCJ Rescue Simulation (Webots-Erebus)** brings exciting new learning opportunities on a newly developed platform, Webots-Erebus. The virtual robot explores and maps a maze with different rooms and identifies victims on its way.
+**RCJ Rescue Simulation (Webots-Erebus)** brings exciting learning opportunities on the Webots-Erebus simulation platform. The virtual robot explores and maps a maze with different rooms and identifies victims on its way.
 {{< /league-intro >}}
 
 {{< league-facts label="Rescue Simulation at a glance" >}}
@@ -37,7 +37,7 @@ The rule set for RCJ Rescue Simulation is similar to RCJ Rescue Maze, extended w
 {{< /league-section >}}
 
 {{< league-section title="Rescue Simulation documentation" >}}
-For the International competition, teams must prepare the following documentation, including the Technical Video, new in 2025.
+For the International competition, teams must prepare the following documentation, including the Technical Video.
 
 {{< league-actions >}}
 {{< league-btn url="https://rescue.rcj.cloud/documents" text="Rescue Simulation documentation and rubrics" >}}

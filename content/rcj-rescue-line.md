@@ -36,7 +36,7 @@ In **RoboCupJunior Rescue Line**, an autonomous robot follows a black line throu
 {{< /league-gallery >}}
 
 {{< league-section title="Rules and documentation" >}}
-Team members may compete in Rescue Line **twice** (2 international events). After that, they must move to another RoboCupJunior sub-league (Simulation or Maze) or league. This can also include the [Rapidly Manufactured Robot Challenge](/rescue/).
+Team members may compete in Rescue Line **twice** (2 international events). After that, they must move to another RoboCupJunior sub-league (Simulation or Maze) or league. This can also include the [Rapidly Manufactured Robot Challenge](https://rrl-rmrc.org/).
 
 To learn more about the Rescue Line challenge, read the Rescue Line rules.
 
@@ -46,7 +46,7 @@ To learn more about the Rescue Line challenge, read the Rescue Line rules.
 
 <h3 class="lg-h3">Rescue Line documentation</h3>
 
-For the International competition, teams must prepare the following documentation, including the Technical Video, new in 2025.
+For the International competition, teams must prepare the following documentation, including the Technical Video.
 
 {{< league-actions >}}
 {{< league-btn url="https://rescue.rcj.cloud/documents" text="Rescue Line documentation and rubrics" >}}

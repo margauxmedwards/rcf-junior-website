@@ -37,7 +37,7 @@ The robot searches a maze for victims. Instead of finding the fastest path, it s
 {{< /league-actions >}}
 {{< /league-item >}}
 {{< league-item title="Rescue Simulation" image="/wp-content/uploads/2025/01/simulation-1024x1024.png" alt="Rendering of the Rescue Simulation maze" >}}
-A newly developed platform, Webots-Erebus, brings exciting new learning opportunities. The virtual robot explores and maps a maze with different rooms and identifies victims on its way.
+The Webots-Erebus simulation platform brings exciting learning opportunities. The virtual robot explores and maps a maze with different rooms and identifies victims on its way.
 
 {{< league-actions >}}
 {{< league-btn url="/rcj-rescue-sim" text="About Rescue Simulation" >}}
