@@ -37,9 +37,9 @@ Robots have stricter weight limits but larger size allowances. They track an inf
 {{< /league-actions >}}
 {{< /league-section >}}
 
-{{< league-section title="RoboCup ball changes: 2026" tone="panel" >}}
+{{< league-section title="The golf-ball-sized IR ball" tone="panel" >}}
 {{< league-media image="/wp-content/uploads/2025/04/close-1024x753.jpg" alt="Hand holding the new orange golf-ball-sized infrared ball, with an inset showing it glowing in infrared" side="right" >}}
-In 2026, RoboCup 2v2 leagues will begin using the **golf-ball-sized IR ball**. The ball emits infrared light and is also orange, so all soccer teams can use the same ball.
+Since 2026, the Infrared league has used the **golf-ball-sized IR ball**. It is the same size and colour as the orange golf ball used in the Vision league, but it also emits infrared light.
 
 {{< league-actions >}}
 {{< league-btn url="/rcj-ir-soccer-ball-2026-changes-announced/" text="Buy or build your own ball" accent="true" >}}
