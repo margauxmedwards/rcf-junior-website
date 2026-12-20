@@ -52,7 +52,7 @@ Please leave any feedback in the [forum](https://junior.forum.robocup.org/c/robo
 {{< league-media image="/wp-content/uploads/2024/10/53666018354_884e9ebc33_o-1024x683.jpg" alt="Young student kneeling on the stage to set up a robot" >}}
 The OnStage Entry competition is open to all teams whose members are all under the minimum age set in the [General Rules](/robocupjunior-general-rules/ "newtab"). The latest official RoboCupJunior OnStage Entry rules and scoresheets are below.
 
-Please leave any feedback in the [forum](https://junior.forum.robocup.org/t/onstage-draft-rules-and-scoresheets-for-2025/4368 "newtab").
+Please leave any feedback in the [forum](https://junior.forum.robocup.org/c/robocupjunior-onstage/7 "newtab").
 
 {{< league-actions >}}
 {{< league-btn url="https://robocup-junior.github.io/onstage-rules/main/onstage_entry_rules.html" text="Entry rules 2027 (HTML)" accent="true" >}}
