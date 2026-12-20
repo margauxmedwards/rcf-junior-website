@@ -87,7 +87,6 @@ The **Workshop on Educational Robotics (WEROB)** is held every year alongside Ro
 
 {{< wp-buttons >}}
 {{< wp-button-item url="/rcj-werob/" text="About WEROB" accent="true" >}}
-{{< wp-button-item url="/call-for-participation-werob-2026/" text="Call for Participation 2026" >}}
 {{< /wp-buttons >}}
 
 {{< wp-anchored-heading id="pathway-to-2050" text="The Pathway to 2050" >}}
