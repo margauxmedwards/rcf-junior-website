@@ -9,7 +9,7 @@
 }
 
 {{< league-intro logo="/wp-content/uploads/2025/01/logo_onstage.png" logo-alt="RoboCupJunior OnStage logo" >}}
-**RoboCupJunior OnStage** invites teams to design, build and program creative, autonomous physical robots. The objective is a live robotic performance that **uses a wide variety of technologies to engage an audience**: dance, storytelling, theatre, games and more. For inspiration, check out the [RoboCupJunior OnStage YouTube channel](https://robocup-junior.github.io/onstage-rules/main/onstage_rules.html#rcj-onstage-channel).
+**RoboCupJunior OnStage** invites teams to design, build and program creative, autonomous physical robots. The objective is a live robotic performance that **uses a wide variety of technologies to engage an audience**: dance, storytelling, theatre, games and more. For inspiration, check out the [RoboCupJunior OnStage YouTube channel](https://www.youtube.com/@rcjonstage).
 
 Music is optional. The league is intended to be open-ended, and teams are encouraged to be creative, innovative and entertaining in both the design of their robots and the overall performance.
 {{< /league-intro >}}
