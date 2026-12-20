@@ -6,7 +6,7 @@
   "categories": [
     "news"
   ],
-  "featured_image": "/wp-content/uploads/2026/04/Screenshot-2026-04-10-at-00-47-19-IMG-20260407-WA0006-asr_flyer_1.pdf.png",
+  "featured_image": "/wp-content/uploads/2026/04/asr-2026-news-card.png",
   "wordpress_excerpt": ""
 }
 
