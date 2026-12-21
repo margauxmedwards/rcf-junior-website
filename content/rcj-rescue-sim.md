@@ -30,7 +30,7 @@ The rule set for RCJ Rescue Simulation is similar to RCJ Rescue Maze, extended w
 {{< /league-more >}}
 
 {{< league-actions >}}
-{{< league-btn url="https://v25.erebus.rcj.cloud/" text="Official Webots-Erebus website" >}}
+{{< league-btn url="https://erebus.rcj.cloud/" text="Official Webots-Erebus website" >}}
 {{< league-btn url="/wp-content/uploads/2026/11/RCJRescueSimulation2027-final.pdf" text="Rescue Simulation 2027 final rules (PDF)" accent="true" newtab="true" >}}
 {{< /league-actions >}}
 {{< /league-media >}}
